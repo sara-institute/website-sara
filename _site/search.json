@@ -42,13 +42,6 @@
     "text": "A five-day, offline, hands-on, in-person course for all learners. No previous coding experience is needed.\n👥 Only 20 seats\n📅 25-29 December 2026\n🍲 Food and stay included\n📍 Dr. Ambedkar Bhawan, Sonipat, Haryana\n🔗 Registration & Payment link Section 8"
   },
   {
-    "objectID": "winter/2026-rstats-winter/index.html#programme",
-    "href": "winter/2026-rstats-winter/index.html#programme",
-    "title": "Statistics using R",
-    "section": "Programme",
-    "text": "Programme\n\n\n\n\n\n\n\nDate\nFocus\n\n\n\n\n24 December (Thursday)\nArrival and check-in in the evening\n\n\n25 December (Friday)\nGetting started: R/RStudio, data types, importing data and tidy data\n\n\n26 December (Saturday)\nDescribing data: summary statistics, tables, distributions and ggplot2\n\n\n27 December (Sunday)\nFrom sample to population: sampling, probability and confidence intervals\n\n\n28 December (Monday)\nTesting ideas: hypothesis tests, t-test, chi-square and ANOVA\n\n\n29 December (Tuesday)\nRelationships and reporting: correlation, regression and sharing results; closing ceremony around 7 PM\n\n\n30 December (Wednesday)\nDeparture\n\n\n\nA typical learning day runs from 10:00 AM to 6:00 PM, with hands-on practice, lunch and question breaks. Timings may be adjusted and confirmed with registered participants."
-  },
-  {
     "objectID": "winter/2026-rstats-winter/index.html#who-should-apply",
     "href": "winter/2026-rstats-winter/index.html#who-should-apply",
     "title": "Statistics using R",
@@ -56,11 +49,18 @@
     "text": "Who should apply?\n\nMaster’s, MPhil and PhD students in Social Science and Humanities\nResearchers and teachers who want practical data-analysis skills\nNGO and policy professionals working with survey data\nFor marginalised community & women learners (five fully free seats)."
   },
   {
-    "objectID": "winter/2026-rstats-winter/index.html#instructor",
-    "href": "winter/2026-rstats-winter/index.html#instructor",
+    "objectID": "winter/2026-rstats-winter/index.html#programme",
+    "href": "winter/2026-rstats-winter/index.html#programme",
     "title": "Statistics using R",
-    "section": "Instructor",
-    "text": "Instructor\n\nDr. Ajay Kumar Koli\nFounder and Director, SARA Institute of Data Science\nDr. Ajay Kumar Koli will teach all modules across the five days, building concepts progressively from one day to the next.\n\nAreas: Research methods, data analytics and R\nExperience: 10 years of teaching and research\nTraining: 20+ research and data-science trainings\n\n\n\nInternational online guest speakers\nInternational experts will join online for special talks. Speaker names, affiliations, talk titles and session timings will be announced soon."
+    "section": "Programme",
+    "text": "Programme\n\n\n\n\n\n\n\nDate\nFocus\n\n\n\n\n24 December (Thursday)\nArrival and check-in in the evening\n\n\n25 December (Friday)\nGetting started: R/RStudio, data types, importing data and tidy data\n\n\n26 December (Saturday)\nDescribing data: summary statistics, tables, distributions and ggplot2\n\n\n27 December (Sunday)\nFrom sample to population: sampling, probability and confidence intervals\n\n\n28 December (Monday)\nTesting ideas: hypothesis tests, t-test, chi-square and ANOVA\n\n\n29 December (Tuesday)\nRelationships and reporting: correlation, regression and sharing results; closing ceremony around 7 PM\n\n\n30 December (Wednesday)\nDeparture\n\n\n\nA typical learning day runs from 10:00 AM to 6:00 PM, with hands-on practice, lunch and question breaks. Timings may be adjusted and confirmed with registered participants."
+  },
+  {
+    "objectID": "winter/2026-rstats-winter/index.html#instructors",
+    "href": "winter/2026-rstats-winter/index.html#instructors",
+    "title": "Statistics using R",
+    "section": "Instructors",
+    "text": "Instructors\n\n\n\n\nGastón Becerra, PhD | \nAssist. Prof. of Sociology\nUniversity of Buenos Aires, Argentina.\n\n\n\n\n\nEmi Tanaka, PhD | \nAcademic Statistician\nThe Australian National University, Australia.\n\n\n\n\n\nVictoria Muchoki | \nHealthcare Data Analyst\nNairobi County,Kenya.\n\n\n\n\n\nDr. Sandra Barragán | \nOfficial Statistician\nThe National Statistics Institute, Spain.\n\n\n\n\n\nDr. Ajay Kumar Koli | \nFounder & Director\nSARA Institute of Data Science, India.\n\n\n\n\nInternational online guest speakers\nInternational experts will join online for special talks. Speaker names, affiliations, talk titles and session timings will be announced soon.\n\nDec 25: Visualising Spatial Data in R by Emi Tanaka\nDec 26: From Data to Models: Hands-On Machine Learning with R by Sandra Barragán\nDec 27: waiting by Victoria Muchoki\nDec 28: Working with APIs and Web Scraping in R by Gastón Becerra\nDec 29: Using LLMs for Qualitative Coding in R by Gastón Becerra\n\n\n\nAjay Koli, PhD | \nHe will teach all modules across the five days, building concepts progressively from one day to the next.\n\nAreas: Research methods, data analytics and R\nExperience: 10 years of teaching and research\nTraining: 20+ research and data-science trainings"
   },
   {
     "objectID": "winter/2026-rstats-winter/index.html#fees",
@@ -70,6 +70,20 @@
     "text": "Fees, seats & scholarships\n\n\n\n\n\n\n\n\n\nCategory\nSeats\nFee\nDeadline / details\n\n\n\n\nFully free seats\n5\n₹0\nFor first-generation learners; apply by 22 November 2026\n\n\nEarly bird\n7\n₹3,600\n40% discount until 27 November 2026, or until seats are filled\n\n\nRegular\n8\n₹6,000\nRegistration closes 18 December 2026\n\n\nSupporter\n—\n₹8,000+\nOptional additional contribution helps support a free seat\n\n\n\nThe fee includes food, accommodation, learning materials and a certificate. A certificate is provided to participants who attend all five days.\n\n\n\n\n\n\nKey Dates\n\n\n\nFree-seat applications close 22 November · free-seat results 25 November · early bird ends 27 November · full-refund deadline 4 December · registration closes 18 December."
   },
   {
+    "objectID": "winter/2026-rstats-winter/index.html#free-seat-application-is-now-closed",
+    "href": "winter/2026-rstats-winter/index.html#free-seat-application-is-now-closed",
+    "title": "Statistics using R",
+    "section": "Free seat application is now closed",
+    "text": "Free seat application is now closed\nWe will announce the selected learners on 25 November."
+  },
+  {
+    "objectID": "winter/2026-rstats-winter/index.html#our-supporters",
+    "href": "winter/2026-rstats-winter/index.html#our-supporters",
+    "title": "Statistics using R",
+    "section": "Our supporters",
+    "text": "Our supporters"
+  },
+  {
     "objectID": "winter/2026-rstats-winter/index.html#venue-practical-information",
     "href": "winter/2026-rstats-winter/index.html#venue-practical-information",
     "title": "Statistics using R",
@@ -77,25 +91,11 @@
     "text": "Venue & practical information\nDr. Ambedkar Bhawan, Sonipat\nThe Ambedkar Educational Society, near Dayanand Hospital, Kakroi Road, Sonipat, Haryana 131001.\n\nFrom Sonipat railway station or bus stand, an e-rickshaw takes approximately 10 minutes.\nBring a laptop and charger, one recent passport-size photograph, ID proof and warm clothes.\nA blanket is provided; bring an extra one if you feel cold.\nParticipants should use their own internet connection during the stay.\nFood is vegetarian. Alcohol, smoking and tobacco are not allowed in the premises.\nAccommodation is simple, hostel-style shared dorms and washrooms, separate for men and women.\nPlease contact SARA before registering if you have accessibility requirements or health needs to discuss.\n\nArrival contact: Mr. Raj Pal - 93063 42596 or 99917 73740\nQuestions from women: Dr. Kiran Lata - 81680 60500"
   },
   {
-    "objectID": "winter/2026-rstats-winter/index.html#free-seat-application",
-    "href": "winter/2026-rstats-winter/index.html#free-seat-application",
-    "title": "Statistics using R",
-    "section": "Free seat application",
-    "text": "Free seat application\nWe will announce the selected learners on 25 November."
-  },
-  {
-    "objectID": "winter/2026-rstats-winter/index.html#registration",
-    "href": "winter/2026-rstats-winter/index.html#registration",
+    "objectID": "winter/2026-rstats-winter/index.html#sec-registration",
+    "href": "winter/2026-rstats-winter/index.html#sec-registration",
     "title": "Statistics using R",
     "section": "Registration & payment",
-    "text": "Registration & payment\nFollow these three steps to register for the Winter School.\n\n1. Make payment\nScan the payment QR code using any UPI app.\n\n\nYou can also use SARA Bank details\n\nAccount name: SARA EDUCATION TRUST\nBank: State Bank of India, Sonipat\nAccount number: 42920911856\nIFSC: SBIN0000721\nUPI ID: 9253152024@sbi\n\nKeep a screenshot of your successful payment.\n\n\n2. Registration guidelines\n\nSelect the appropriate fee category.\nFor paid categories, complete the payment before filling in the form.\nFree seat: upload a screenshot of your SARA confirmation email.\nEnter your UTR or transaction reference number accurately.\nKeep your payment screenshot until your registration is confirmed.\nRead the photo-consent question and indicate your preference.\nSubmit the form and wait for confirmation by email.\n\n\n\n\n\n\n\nImportant\n\n\n\nPaid seats: A paid seat is confirmed only after SARA verifies the payment. Submitting the form alone does not confirm your seat.\nFree seats: Five fully free seats are available for first-generation learners. Apply by 22 November 2026. No supporting documents are required, according to the brochure.\n\n\n\n\n3. Complete Registration\n\n\nScan this QR code to open the registration form or click on this link https://forms.gle/EEne7qCCUX7LstpN6"
-  },
-  {
-    "objectID": "winter/2026-rstats-winter/index.html#flyer",
-    "href": "winter/2026-rstats-winter/index.html#flyer",
-    "title": "Statistics using R",
-    "section": "Flyer and detailed brochure",
-    "text": "Flyer and detailed brochure\nShare it today. Help someone learn tomorrow. Together, let’s make education accessible to everyone!\n\nDownload flyer (PDF) Download detailed brochure (PDF)\n\n\nFlyer preview\n\n\n\nYour browser cannot display the PDF preview. Open or download the flyer.\n\n\n\nIf the PDF preview does not load on your device, use the Download flyer button above."
+    "text": "Registration & payment\nFollow these three steps to register for the Winter School.\n\n1. Make payment\nScan the payment QR code using any UPI app.\n\nYou can also use SARA Bank details\n\nAccount name: SARA EDUCATION TRUST\nBank: State Bank of India, Sonipat\nAccount number: 42920911856\nIFSC: SBIN0000721\nUPI ID: 9253152024@sbi\n\nKeep a screenshot of your successful payment.\n\n\n2. Registration guidelines\n\nSelect the appropriate fee category.\nFor paid categories, complete the payment before filling in the form.\nFree seat: upload a screenshot of your SARA confirmation email.\nEnter your UTR or transaction reference number accurately.\nKeep your payment screenshot until your registration is confirmed.\nRead the photo-consent question and indicate your preference.\nSubmit the form and wait for confirmation by email.\n\n\n\n\n\n\n\nImportant\n\n\n\nPaid seats: A paid seat is confirmed only after SARA verifies the payment. Submitting the form alone does not confirm your seat.\nFree seats: Five fully free seats are available for first-generation learners. Apply by 22 November 2026. No supporting documents are required, according to the brochure.\n\n\n\n\n3. Complete Registration\n\n\nScan this QR code to open the registration form or click on this link https://forms.gle/EEne7qCCUX7LstpN6"
   },
   {
     "objectID": "winter/2024-stats-winter/index.html",
@@ -564,7 +564,7 @@
     "href": "bootcamp.html",
     "title": "SARA Data Science Bootcamp",
     "section": "",
-    "text": "Star\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nPublish Research using Quarto\n\n\n2nd SARA Bootcamp\n\n\n\nR\n\nData Science\n\nBootcamp\n\nQuarto\n\n\n\nA hands-on, immersive three-day offline bootcamp for researchers, academics, students, and data enthusiasts — all levels welcome.\n\n\n\n\n\nNov 5, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nPublish using Quarto\n\n\n1st SARA Bootcamp\n\n\n\nR\n\nData Science\n\nBootcamp\n\nCompleted\n\nQuarto\n\n\n\n\n\n\n\n\n\nMar 3, 2025\n\n\n\n\n\nNo matching items\n Back to top"
+    "text": "Star\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nPublish Research using Quarto\n\n\n2nd SARA Bootcamp\n\n\n\nR\n\nData Science\n\nBootcamp\n\nQuarto\n\n\n\nA hands-on, immersive three-day offline bootcamp for researchers, academics, students, and data enthusiasts — all levels welcome.\n\n\n\n\n\nDec 3, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nPublish using Quarto\n\n\n1st SARA Bootcamp\n\n\n\nR\n\nData Science\n\nBootcamp\n\nCompleted\n\nQuarto\n\n\n\n\n\n\n\n\n\nMar 3, 2025\n\n\n\n\n\nNo matching items\n Back to top"
   },
   {
     "objectID": "bootcamp/2026-bootcamp/index.html#watch-video-to-see-the-highlights",
@@ -648,7 +648,14 @@
     "href": "news.html",
     "title": "News & Events",
     "section": "",
-    "text": "We successfully completed the 3rd SARA Summer School on “R for Researchers” - a five-day intensive, hands-on workshop designed to equip researchers with practical R programming skills for data analysis, visualisation, and reproducible research.\n\n\n\n\n\nOur co-founder and Executive Director Dr. Ajay Koli was invited as an online speaker at the Ghana R Conference 2026 held at Accra, Ghana from 9-10 July 2026 with the theme: “Ghana Digitalisation Drive: Transforming the AI Eco-Space of Ghana with R Software”. His talk title was “R for Beginners”.\n\n\n\n\n\n\n\n\n\n🎉 The 2nd SARA Bootcamp just wrapped up!\n\n\n\n\n\nProf. Samantha MacBride from Baruch College, USA delivered this pro-bono Guest Lecture at the 2nd SARA Coding Bootcamp, March 2026.\n\n\n\n\n\nA heartfelt thank you to the SBI SC/ST Employees Welfare Association for the warm invitation to be part of your platform! 🙏🏽\nSpecial thanks to Mr. Anand Pal Ahlawat for providing this opportunity to connect! 💙\nIt was truly an honour for our founders, Dr Ajay Kumar Koli, PhD & Dr. Kiran Lata, to speak about the transformative power of coding and technology. Conversations like these remind us why we do what we do at SARA - making knowledge accessible and inspiring the next generation of changemakers.\n\n\n\n\nOnline talk “Your CV, Your Future” by Abraham George from UK\n\n\n\n\n\nAbout 2nd SARA Statistics Winter School\n\n\n\n\n\nGreat energy at Dr. Ajay Koli’s talk “Why Code? Unlocking New Possibilities for Social Researchers” talk with the Department of Sociology at Delhi University!\nExplored why coding skills matter beyond tech — from data analysis to understanding digital society. Loved the engaging questions and discussions with students and faculty.\nThanks to the Prof. Anuja Agrawal (Head of Department), Department of Sociology, DSE, Delhi University for the warm welcome!\n\n\n\n\n\nOnline Talk “Life, Universe & Data Visualization” by Jason Forrest, New York, USA.\n\n\n\n\n\nOnline Talk “Recognizing the Signs of Stress” by Kenneth Minor, New York, USA.\n\n\n\n\n\nDainik Bhaskar (दैनिक भास्कर)\n\n\n\n\n\nThank you to Julius Maximilians University of Würzburg, Germany, and Michaela Thiel for the kind shout-out about our work at the SARA Institute of Data Science!\n🔗 Read more: UNI WÜRZBURG COMMUNITY - 1000 Careers One Story\n\n\n\n\n\nOnline Talk “Digital Literacy for Women” by Prof. Dr. Suman Munday, BPSM University, Haryana.\n\n\n\n\n\nWe at SARA Institute would like to extend our heartfelt gratitude to The News Beak for featuring us in their news coverage. This recognition is a testament to the hard work, dedication, and passion of everyone involved at SARA, from our students and volunteers to our supporters and educators. Being highlighted by a respected outlet like The News Beak not only amplifies our mission of empowering marginalized communities in India through data science education but also validates our ongoing efforts to create equitable opportunities.\nThis feature will undoubtedly help spread awareness about our initiatives, fostering more support and engagement from the community. We are committed to continuing our work with the same enthusiasm and to reaching even more students who can benefit from quality education and mentorship.\nThank you once again, The News Beak, for shining a light on our journey. Your support plays a vital role in motivating us to keep moving forward and expanding our impact.\n\n\n\n\n\n\nOn behalf of the entire SARA Institute of Data Science team, we extend our deepest gratitude to the Food Technology Department at Guru Jambheshwar University, Hisar, for graciously hosting us for the Data Science Workshop.\nA special thanks to Dr. Prof. Manish Kumar, Head of the Department, for your unwavering support, vision, and leadership in fostering innovation and learning. Your team’s enthusiasm and collaborative spirit made the event an incredible success!\nWe are honored to have had the opportunity to share insights and empower students with data science knowledge. Looking forward to more collaborations and impactful learning experiences in the future!"
+    "text": "Dr. Ajay Kumar Koli, Founder and Director of SARA, led a session on Reproducible Research using Quarto and GitHub at the Digital Humanities Bootcamp 2026, School of Humanities, Social Sciences & Liberal Arts, SGT University. Participants took up version control, automated reporting and reproducible publishing with great curiosity.\n\n\n\n\n\nWe successfully completed the 3rd SARA Summer School on “R for Researchers” - a five-day intensive, hands-on workshop designed to equip researchers with practical R programming skills for data analysis, visualisation, and reproducible research.\n\n\n\n\n\nOur co-founder and Executive Director Dr. Ajay Koli was invited as an online speaker at the Ghana R Conference 2026 held at Accra, Ghana from 9-10 July 2026 with the theme: “Ghana Digitalisation Drive: Transforming the AI Eco-Space of Ghana with R Software”. His talk title was “R for Beginners”.\n\n\n\n\n\n\n\n\n\n🎉 The 2nd SARA Bootcamp just wrapped up!\n\n\n\n\n\nProf. Samantha MacBride from Baruch College, USA delivered this pro-bono Guest Lecture at the 2nd SARA Coding Bootcamp, March 2026.\n\n\n\n\n\nA heartfelt thank you to the SBI SC/ST Employees Welfare Association for the warm invitation to be part of your platform! 🙏🏽\nSpecial thanks to Mr. Anand Pal Ahlawat for providing this opportunity to connect! 💙\nIt was truly an honour for our founders, Dr Ajay Kumar Koli, PhD & Dr. Kiran Lata, to speak about the transformative power of coding and technology. Conversations like these remind us why we do what we do at SARA - making knowledge accessible and inspiring the next generation of changemakers.\n\n\n\n\nOnline talk “Your CV, Your Future” by Abraham George from UK\n\n\n\n\n\nAbout 2nd SARA Statistics Winter School\n\n\n\n\n\nGreat energy at Dr. Ajay Koli’s talk “Why Code? Unlocking New Possibilities for Social Researchers” talk with the Department of Sociology at Delhi University!\nExplored why coding skills matter beyond tech — from data analysis to understanding digital society. Loved the engaging questions and discussions with students and faculty.\nThanks to the Prof. Anuja Agrawal (Head of Department), Department of Sociology, DSE, Delhi University for the warm welcome!\n\n\n\n\n\nOnline Talk “Life, Universe & Data Visualization” by Jason Forrest, New York, USA.\n\n\n\n\n\nOnline Talk “Recognizing the Signs of Stress” by Kenneth Minor, New York, USA.\n\n\n\n\n\nDainik Bhaskar (दैनिक भास्कर)\n\n\n\n\n\nThank you to Julius Maximilians University of Würzburg, Germany, and Michaela Thiel for the kind shout-out about our work at the SARA Institute of Data Science!\n🔗 Read more: UNI WÜRZBURG COMMUNITY - 1000 Careers One Story\n\n\n\n\n\nOnline Talk “Digital Literacy for Women” by Prof. Dr. Suman Munday, BPSM University, Haryana.\n\n\n\n\n\nWe at SARA Institute would like to extend our heartfelt gratitude to The News Beak for featuring us in their news coverage. This recognition is a testament to the hard work, dedication, and passion of everyone involved at SARA, from our students and volunteers to our supporters and educators. Being highlighted by a respected outlet like The News Beak not only amplifies our mission of empowering marginalized communities in India through data science education but also validates our ongoing efforts to create equitable opportunities.\nThis feature will undoubtedly help spread awareness about our initiatives, fostering more support and engagement from the community. We are committed to continuing our work with the same enthusiasm and to reaching even more students who can benefit from quality education and mentorship.\nThank you once again, The News Beak, for shining a light on our journey. Your support plays a vital role in motivating us to keep moving forward and expanding our impact.\n\n\n\n\n\n\nOn behalf of the entire SARA Institute of Data Science team, we extend our deepest gratitude to the Food Technology Department at Guru Jambheshwar University, Hisar, for graciously hosting us for the Data Science Workshop.\nA special thanks to Dr. Prof. Manish Kumar, Head of the Department, for your unwavering support, vision, and leadership in fostering innovation and learning. Your team’s enthusiasm and collaborative spirit made the event an incredible success!\nWe are honored to have had the opportunity to share insights and empower students with data science knowledge. Looking forward to more collaborations and impactful learning experiences in the future!"
+  },
+  {
+    "objectID": "news.html#november-2026-sara-founder-delivers-a-session-at-sgt-universitys-digital-humanities-bootcamp",
+    "href": "news.html#november-2026-sara-founder-delivers-a-session-at-sgt-universitys-digital-humanities-bootcamp",
+    "title": "News & Events",
+    "section": "",
+    "text": "Dr. Ajay Kumar Koli, Founder and Director of SARA, led a session on Reproducible Research using Quarto and GitHub at the Digital Humanities Bootcamp 2026, School of Humanities, Social Sciences & Liberal Arts, SGT University. Participants took up version control, automated reporting and reproducible publishing with great curiosity."
   },
   {
     "objectID": "news.html#july-3rd-sara-summer-school-r-for-researchers",
@@ -1096,7 +1103,7 @@
     "href": "winter.html",
     "title": "SARA Data Science Winter School",
     "section": "",
-    "text": "Star\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nStatistics using R\n\n\n3rd SARA Winter School 2026\n\n\n\nR\n\nData Science\n\nWinter School\n\nStatistics\n\n\n\n\n\n\n\n\n\nNov 24, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nStatistics using R\n\n\n2nd SARA Winter School\n\n\n\nR\n\nData Science\n\nWinter School\n\nStatistics\n\n\n\nEmpowering Social Science & Humanities Students with Data Skills\n\n\n\n\n\nJan 27, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nStatistics using R\n\n\n1st SARA Winter School\n\n\n\nR\n\nData Science\n\nWinter School\n\nStatistics\n\n\n\n\n\n\n\n\n\nDec 16, 2024\n\n\n\n\n\nNo matching items\n Back to top"
+    "text": "Star\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nStatistics using R\n\n\n3rd SARA Winter School 2026 | Non-profit Event\n\n\n\nR\n\nData Science\n\nWinter School\n\nStatistics\n\n3rd\n\n2026\n\n\n\n\n\n\n\n\n\nDec 3, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nStatistics using R\n\n\n2nd SARA Winter School\n\n\n\nR\n\nData Science\n\nWinter School\n\nStatistics\n\n\n\nEmpowering Social Science & Humanities Students with Data Skills\n\n\n\n\n\nJan 27, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nStatistics using R\n\n\n1st SARA Winter School\n\n\n\nR\n\nData Science\n\nWinter School\n\nStatistics\n\n\n\n\n\n\n\n\n\nDec 16, 2024\n\n\n\n\n\nNo matching items\n Back to top"
   },
   {
     "objectID": "winter/2025-stats-winter/index.html",
@@ -1195,54 +1202,5 @@
     "title": "Reproducible Research using R",
     "section": "",
     "text": "Back to top"
-  },
-  {
-    "objectID": "winter/2026-rstats-winter/index.html#guest-speakers",
-    "href": "winter/2026-rstats-winter/index.html#guest-speakers",
-    "title": "Statistics using R",
-    "section": "Guest Speakers",
-    "text": "Guest Speakers\n\n\n\n\nGastón Becerra, PhD | \nAssist. Prof. of Sociology\nUniversity of Buenos Aires\n\n\n\n\n\nEmi Tanaka, PhD | \nAcademic Statistician\nThe Australian National University"
-  },
-  {
-    "objectID": "winter/2026-rstats-winter/index.html#instructors",
-    "href": "winter/2026-rstats-winter/index.html#instructors",
-    "title": "Statistics using R",
-    "section": "Instructors",
-    "text": "Instructors\n\n\n\n\nGastón Becerra, PhD | \nAssist. Prof. of Sociology\nUniversity of Buenos Aires, Argentina.\n\n\n\n\n\nEmi Tanaka, PhD | \nAcademic Statistician\nThe Australian National University, Australia.\n\n\n\n\n\nInternational online guest speakers\nInternational experts will join online for special talks. Speaker names, affiliations, talk titles and session timings will be announced soon.\n\nDec 25: Visualising Spatial Data in R by Emi Tanaka\nDec 28: Working with APIs and Web Scraping in R by Gastón Becerra\nDec 29: Using LLMs for Qualitative Coding in R by Gastón Becerra\n\n\n\nAjay Koli, PhD | \nHe will teach all modules across the five days, building concepts progressively from one day to the next.\n\nAreas: Research methods, data analytics and R\nExperience: 10 years of teaching and research\nTraining: 20+ research and data-science trainings"
-  },
-  {
-    "objectID": "winter/2026-rstats-winter/index.html#thank-you-to-our-supporters",
-    "href": "winter/2026-rstats-winter/index.html#thank-you-to-our-supporters",
-    "title": "Statistics using R",
-    "section": "Thank you to our supporters",
-    "text": "Thank you to our supporters"
-  },
-  {
-    "objectID": "winter/2026-rstats-winter/index.html#programme-1",
-    "href": "winter/2026-rstats-winter/index.html#programme-1",
-    "title": "Statistics using R",
-    "section": "Programme",
-    "text": "Programme\n\n\n\n\n\n\n\nDate\nFocus\n\n\n\n\n24 December (Thursday)\nArrival and check-in in the evening\n\n\n25 December (Friday)\nGetting started: R/RStudio, data types, importing data and tidy data\n\n\n26 December (Saturday)\nDescribing data: summary statistics, tables, distributions and ggplot2\n\n\n27 December (Sunday)\nFrom sample to population: sampling, probability and confidence intervals\n\n\n28 December (Monday)\nTesting ideas: hypothesis tests, t-test, chi-square and ANOVA\n\n\n29 December (Tuesday)\nRelationships and reporting: correlation, regression and sharing results; closing ceremony around 9 PM\n\n\n30 December (Wednesday)\nDeparture\n\n\n\nA typical learning day runs from 10:00 AM to 6:00 PM, with hands-on practice, lunch and question breaks. Timings may be adjusted and confirmed with registered participants."
-  },
-  {
-    "objectID": "winter/2026-rstats-winter/index.html#our-supporters",
-    "href": "winter/2026-rstats-winter/index.html#our-supporters",
-    "title": "Statistics using R",
-    "section": "Our supporters",
-    "text": "Our supporters"
-  },
-  {
-    "objectID": "winter/2026-rstats-winter/index.html#sec-registration",
-    "href": "winter/2026-rstats-winter/index.html#sec-registration",
-    "title": "Statistics using R",
-    "section": "Registration & payment",
-    "text": "Registration & payment\nFollow these three steps to register for the Winter School.\n\n1. Make payment\nScan the payment QR code using any UPI app.\n\nYou can also use SARA Bank details\n\nAccount name: SARA EDUCATION TRUST\nBank: State Bank of India, Sonipat\nAccount number: 42920911856\nIFSC: SBIN0000721\nUPI ID: 9253152024@sbi\n\nKeep a screenshot of your successful payment.\n\n\n2. Registration guidelines\n\nSelect the appropriate fee category.\nFor paid categories, complete the payment before filling in the form.\nFree seat: upload a screenshot of your SARA confirmation email.\nEnter your UTR or transaction reference number accurately.\nKeep your payment screenshot until your registration is confirmed.\nRead the photo-consent question and indicate your preference.\nSubmit the form and wait for confirmation by email.\n\n\n\n\n\n\n\nImportant\n\n\n\nPaid seats: A paid seat is confirmed only after SARA verifies the payment. Submitting the form alone does not confirm your seat.\nFree seats: Five fully free seats are available for first-generation learners. Apply by 22 November 2026. No supporting documents are required, according to the brochure.\n\n\n\n\n3. Complete Registration\n\n\nScan this QR code to open the registration form or click on this link https://forms.gle/EEne7qCCUX7LstpN6"
-  },
-  {
-    "objectID": "winter/2026-rstats-winter/index.html#free-seat-application-is-now-closed",
-    "href": "winter/2026-rstats-winter/index.html#free-seat-application-is-now-closed",
-    "title": "Statistics using R",
-    "section": "Free seat application is now closed",
-    "text": "Free seat application is now closed\nWe will announce the selected learners on 25 November."
   }
 ]

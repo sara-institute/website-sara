@@ -1,0 +1,109 @@
+---
+title: "People"
+subtitle: "The trustees, volunteers and speakers who make SARA possible"
+page-layout: full
+title-block-banner: false
+listing:
+  id: people-grid
+  contents: "people/*.qmd"
+  template: _people-grid.ejs
+  fields: [title, image, role, group, status, year, order]
+  page-size: 1000
+  sort-ui: false
+  filter-ui: false
+---
+
+<!-- Filter bar. The cards below come from people/*.qmd (one file per person). -->
+
+```{=html}
+<div class="people-filters">
+  <input type="search" id="people-search" class="people-search"
+         placeholder="Search by name" aria-label="Search people">
+  <div class="people-chips" role="group" aria-label="Filter by group">
+    <button type="button" class="chip is-active" data-group="all">All</button>
+    <button type="button" class="chip" data-group="trustee">Trustees</button>
+    <button type="button" class="chip" data-group="volunteer">Volunteers</button>
+    <button type="button" class="chip" data-group="speaker">Speakers</button>
+  </div>
+  <div class="people-subchips" id="people-subchips" aria-live="polite"></div>
+</div>
+<p class="people-count" id="people-count" aria-live="polite"></p>
+```
+
+::: {#people-grid}
+:::
+
+```{=html}
+<p class="people-empty" id="people-empty" hidden>No one matches this filter yet.</p>
+<script>
+(function () {
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.person-card'));
+  var chips = document.querySelectorAll('.people-chips .chip');
+  var sub = document.getElementById('people-subchips');
+  var search = document.getElementById('people-search');
+  var count = document.getElementById('people-count');
+  var empty = document.getElementById('people-empty');
+  var state = { group: 'all', sub: 'all', q: '' };
+
+  function subOptions(group) {
+    if (group === 'volunteer') return [['all', 'All'], ['present', 'Present'], ['past', 'Past']];
+    if (group === 'speaker') {
+      var years = {};
+      cards.forEach(function (c) { if (c.dataset.group === 'speaker' && c.dataset.year) years[c.dataset.year] = 1; });
+      var list = Object.keys(years).sort(function (a, b) { return b - a; });
+      return [['all', 'All years']].concat(list.map(function (y) { return [y, y]; }));
+    }
+    return [];
+  }
+
+  function drawSub() {
+    sub.innerHTML = '';
+    subOptions(state.group).forEach(function (o) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'chip chip-sub' + (state.sub === o[0] ? ' is-active' : '');
+      b.textContent = o[1];
+      b.addEventListener('click', function () { state.sub = o[0]; apply(); });
+      sub.appendChild(b);
+    });
+  }
+
+  function matches(c) {
+    if (state.group !== 'all' && c.dataset.group !== state.group) return false;
+    if (state.sub !== 'all') {
+      if (state.group === 'volunteer' && c.dataset.status !== state.sub) return false;
+      if (state.group === 'speaker' && c.dataset.year !== state.sub) return false;
+    }
+    if (state.q && c.dataset.name.indexOf(state.q) === -1) return false;
+    return true;
+  }
+
+  function apply() {
+    var shown = 0;
+    cards.forEach(function (c) { var ok = matches(c); c.hidden = !ok; if (ok) shown++; });
+    chips.forEach(function (c) { c.classList.toggle('is-active', c.dataset.group === state.group); });
+    drawSub();
+    count.textContent = shown + (shown === 1 ? ' person' : ' people');
+    empty.hidden = shown !== 0;
+    try {
+      var p = new URLSearchParams();
+      if (state.group !== 'all') p.set('group', state.group);
+      if (state.sub !== 'all') p.set('sub', state.sub);
+      history.replaceState(null, '', p.toString() ? '?' + p.toString() : location.pathname);
+    } catch (e) {}
+  }
+
+  chips.forEach(function (c) {
+    c.addEventListener('click', function () { state.group = c.dataset.group; state.sub = 'all'; apply(); });
+  });
+  search.addEventListener('input', function () { state.q = search.value.trim().toLowerCase(); apply(); });
+
+  try {
+    var p = new URLSearchParams(location.search);
+    if (p.get('group')) state.group = p.get('group');
+    if (p.get('sub')) state.sub = p.get('sub');
+  } catch (e) {}
+  apply();
+})();
+</script>
+```

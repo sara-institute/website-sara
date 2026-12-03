@@ -1,6 +1,6 @@
 ---
 title: "Statistics using R"
-subtitle: "3rd SARA Winter School 2026"
+subtitle: "3rd SARA Winter School 2026 | Non-profit Event"
 image: "images/flyer.jpeg"
 date: today
 date-format: medium
@@ -21,7 +21,7 @@ format:
 execute:
   echo: false
   warning: false
-categories: [R, Data Science, Winter School, Statistics]
+categories: [R, Data Science, Winter School, Statistics, 3rd, "2026"]
 lightbox: true
 ---
 
@@ -88,18 +88,46 @@ The Australian National University, Australia.
 ::: 
 :::
 
-<!-- ::: {.col}
+::: {.col}
+::: {.card}
+
+![](images/victoria.jpg)
+
+**Victoria Muchoki** | [{{< fa brands linkedin >}}](https://www.linkedin.com/in/victoria-muchoki/)
+
+Healthcare Data Analyst
+
+Nairobi County,<br>Kenya.
+:::
+:::
+
+::: {.col}
+::: {.card}
+
+![](images/sandra.jpg)
+
+**Dr. Sandra Barragán** | [{{< fa brands linkedin >}}](https://www.linkedin.com/in/sandra-barragan/)
+
+Official Statistician 
+
+The National Statistics Institute, Spain.
+
+:::
+:::
+
+::: {.col}
 ::: {.card}
 
 ![](images/ajay.jpeg)
 
 **Dr. Ajay Kumar Koli** | [{{< fa brands linkedin >}}](https://www.linkedin.com/in/ajay-kumar-koli/)
 
-Data Science Educator
+Founder & Director
 
-SARA Institute, India.
+SARA Institute of Data Science, India.
+
 :::
-::: -->
+:::
 
 :::: 
 
@@ -108,6 +136,8 @@ SARA Institute, India.
 International experts will join online for special talks. Speaker names, affiliations, talk titles and session timings will be announced soon.
 
 - **Dec 25:** *Visualising Spatial Data in R* by Emi Tanaka
+- **Dec 26:** *From Data to Models: Hands-On Machine Learning with R* by Sandra Barragán
+- **Dec 27:** *waiting* by Victoria Muchoki
 - **Dec 28:** *Working with APIs and Web Scraping in R* by Gastón Becerra
 - **Dec 29:** *Using LLMs for Qualitative Coding in R* by Gastón Becerra
 

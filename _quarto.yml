@@ -9,6 +9,8 @@ project:
     - "about/index.*md"
   preview: 
     browser: true
+  resources:
+    - people/images/*  
   #output-dir: docs
 
 
@@ -64,13 +66,13 @@ website:
       - text: Collaborations
         href: workshops.qmd
       - text: Team
-        href: team.qmd
+        href: people.qmd
       
         
       
   page-footer:
     background: "#1e3a5f"
-    left: "SARA Institute &copy; 2023 - Present"
+    left: "SARA Institute &copy; 2026"
     center:
       - text: "{{< iconify fa6-brands bluesky >}}"
         href: https://bsky.app/profile/sarainstitute.bsky.social  
@@ -103,6 +105,7 @@ format:
     theme: 
      - flatly
      - test.scss
+     - people.scss
     css: styles.css
     toc: false
 

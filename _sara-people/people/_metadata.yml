@@ -1,0 +1,6 @@
+# Applies to every profile in this folder
+filters:
+  - ../person-profile.lua
+title-block-style: none
+toc: false
+page-layout: article

@@ -31,6 +31,15 @@ Here you will find schedules for our special online events:
 
 ::: {.col}
 ::: {.card}
+
+## 28 November 2026 SARA Founder delivers a session at SGT University's Digital Humanities Bootcamp
+
+Dr. Ajay Kumar Koli, Founder and Director of SARA, led a session on Reproducible Research using Quarto and GitHub at the Digital Humanities Bootcamp 2026, School of Humanities, Social Sciences & Liberal Arts, SGT University. Participants took up version control, automated reporting and reproducible publishing with great curiosity.
+
+![](images/sgt-workshop-ajay.png)
+
+-----
+
 ## 26 July 3rd SARA Summer School "R for Researchers"
 
 We successfully completed the 3rd SARA Summer School on "R for Researchers" - a five-day intensive, hands-on workshop designed to equip researchers with practical R programming skills for data analysis, visualisation, and reproducible research.

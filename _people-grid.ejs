@@ -1,0 +1,38 @@
+<%
+  // Order on the "All" view: trustees, present volunteers, speakers (newest year first), past volunteers.
+  const rank = (it) => it.group === 'trustee' ? 0
+    : it.group === 'volunteer' ? (it.status === 'past' ? 3 : 1) : 2;
+  const num = (v, d) => (v === undefined || v === null || v === '' || isNaN(Number(v))) ? d : Number(v);
+  const sorted = items.slice().sort((a, b) =>
+    rank(a) - rank(b) ||
+    num(b.year, 0) - num(a.year, 0) ||
+    num(a.order, 999) - num(b.order, 999) ||
+    String(a.title).localeCompare(String(b.title)));
+  const initials = (name) => String(name).replace(/^(Dr\.?|Prof\.?|Mr\.?|Ms\.?|Mrs\.?)\s+/i, '')
+    .split(/\s+/).filter(Boolean).slice(0, 2).map(w => w[0].toUpperCase()).join('');
+  const label = (it) => it.group === 'trustee' ? 'Trustee'
+    : it.group === 'speaker' ? ('Speaker' + (it.year ? ' · ' + it.year : ''))
+    : (it.status === 'past' ? 'Volunteer · Past' : 'Volunteer');
+%>
+```{=html}
+<div class="people-grid list">
+<% for (const item of sorted) { %>
+  <a class="person-card" href="<%- item.path %>"
+     data-group="<%= item.group || '' %>" data-status="<%= item.status || '' %>"
+     data-year="<%= item.year || '' %>" data-name="<%= String(item.title).toLowerCase() %>">
+    <span class="person-photo">
+      <% if (item.image) { %>
+        <img src="<%- String(item.image).replace(/^\//, '') %>" alt="<%= item.title %>" loading="lazy">
+      <% } else { %>
+        <span class="person-initials" aria-hidden="true"><%= initials(item.title) %></span>
+      <% } %>
+    </span>
+    <span class="person-meta">
+      <span class="person-tag person-tag-<%= item.group || 'none' %>"><%= label(item) %></span>
+      <span class="person-name"><%= item.title %></span>
+      <% if (item.role) { %><span class="person-role"><%= item.role %></span><% } %>
+    </span>
+  </a>
+<% } %>
+</div>
+```
