@@ -1,0 +1,23 @@
+---
+title: "Wolf Riepl"
+role: "Statistik, Germany"
+group: speaker
+year: 2025
+order: 1
+image: images/wolf-speaker.jpg
+talk: "Visualising Spatial Data in R"
+talk-link: "https://www.youtube.com/"
+links:
+  linkedin: "https://www.linkedin.com/"
+  x: "https://x.com/"
+  website: "https://example.org"
+  email: "name@example.org"
+---
+
+This is a sample biography for **Dr. Sample Speaker One**. Replace this text with two or three
+short paragraphs: who they are, how they are connected with SARA, and what they
+have done for the institute.
+
+## Contribution to SARA
+
+Write a few lines here, or delete this section.

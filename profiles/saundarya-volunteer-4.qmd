@@ -1,0 +1,17 @@
+---
+title: "Saundarya"
+role: "Edinburgh, UK"
+group: volunteer
+status: present
+order: 1
+image: images/saundarya-volunteer-4.jpg
+links:
+  linkedin: "https://www.linkedin.com/"
+  x: "https://x.com/"
+  website: "https://example.org"
+  email: "name@example.org"
+---
+
+Saundarya is an anti-caste researcher based in Edinburgh. She is currently a PhD candidate in English Literature at the University of Edinburgh, and she holds an MPhil in English from the University of Delhi. Her research focuses on anti-caste literature, affect theory and utopian studies.
+
+She is a staunch believer in the power of literature, love and hope.

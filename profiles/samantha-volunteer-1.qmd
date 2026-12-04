@@ -1,0 +1,17 @@
+---
+title: "Samantha MacBride"
+role: "New York, USA"
+group: [volunteer, speaker]
+status: present
+order: 1
+image: images/samantha-volunteer-1.jpg
+links:
+  linkedin: "https://www.linkedin.com/"
+  x: "https://x.com/"
+  website: "https://example.org"
+  email: "name@example.org"
+---
+
+Dr. Samantha MacBride teaches at the Marxe School of Public and International Affairs, Baruch College, City University of New York. She is a social scientist with academic and applied experience in all aspects of waste management. Her 2012 book, Recycling Reconsidered (MIT Press), is a critical evaluation of the history of recycling in the USA.
+
+Her geographic specialisation is the United States generally, and New York State and City in particular, with some comparative research on the UK and Italy. Samantha is an avid composter and an advisor to a grassroots community organisation that specialises in composting, environmental education and growing.

@@ -1,0 +1,29 @@
+---
+# COPY this file to profiles/firstname-lastname.qmd (a file starting with "_" is ignored by Quarto)
+title: "Full Name"                 # shown as the person's name
+role: "Volunteer, Bridge Course"   # one short line shown under the name
+group: volunteer                   # trustee | volunteer | speaker
+status: present                    # volunteers only: present | past
+year: 2026                         # speakers: year of the talk (volunteers: leave out)
+order: 1                           # optional: smaller numbers come first within a group
+image: images/firstname-lastname.jpg   # put the photo in profiles/images/ (portrait, about 4:5, under 300 KB)
+talk: "Title of the talk"          # speakers only (optional)
+talk-link: "https://youtu.be/..."  # speakers only (optional): recording
+links:                             # keep only the ones you have
+  linkedin: "https://www.linkedin.com/in/..."
+  x: "https://x.com/..."
+  instagram: "https://www.instagram.com/..."
+  facebook: "https://www.facebook.com/..."
+  youtube: "https://www.youtube.com/@..."
+  github: "https://github.com/..."
+  scholar: "https://scholar.google.com/citations?user=..."
+  orcid: "https://orcid.org/..."
+  website: "https://..."
+  email: "name@example.org"
+---
+
+Write the biography here in two or three short paragraphs.
+
+## Contribution to SARA
+
+Optional. Add photos, videos or links below if you like.

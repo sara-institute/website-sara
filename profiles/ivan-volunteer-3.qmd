@@ -1,0 +1,17 @@
+---
+title: "Ivan Ćorić"
+role: "Zagreb, Croatia"
+group: volunteer
+status: present
+order: 1
+image: images/ivan-volunteer-3.jpeg
+links:
+  linkedin: "https://www.linkedin.com/"
+  x: "https://x.com/"
+  website: "https://example.org"
+  email: "name@example.org"
+---
+
+Ivan Ćorić holds a Master's degree in History from the University of Zagreb, where he is now pursuing a PhD in History. He is a research assistant at the Croatian Institute of History and at the Cold War History Research Center, Corvinus University of Budapest. He is also a candidate for membership in the International Academy of Sciences and Arts of Bosnia and Herzegovina.
+
+His research focuses on modern and contemporary Croatian and Yugoslav history, especially Yugoslavia's relations with other actors during the Cold War. He has delivered lectures on these topics, and his other research interests include Soviet and Eastern European history.

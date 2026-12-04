@@ -1,0 +1,20 @@
+---
+title: "Dr. Ajay Kumar Koli"
+role: "President, SARA Ed. Trust"
+group: trustee
+order: 1
+image: images/01-trustee-ajay.jpeg
+links:
+  linkedin: "https://www.linkedin.com/"
+  x: "https://x.com/"
+  website: "https://example.org"
+  email: "name@example.org"
+---
+
+Dr. Ajay Kumar Koli is the Founder and Director of the SARA Institute of Data Science (Savitribai Ramabai Institute), a registered non-profit educational trust based in Sonipat, Haryana. A first-generation graduate and educator with a PhD in Management Studies, he is guided by Ambedkarite and Bahujan values and believes that data science should belong to everyone.
+
+He teaches statistics, R, Quarto and GitHub, and is currently pursuing an MSc in Data Science at IGNOU to strengthen his teaching. His own journey from first-generation learner to educator shapes how he teaches, with patience, plain language and no assumption that learners already know the basics.
+
+## Contribution to SARA
+
+Dr. Koli founded SARA to make data science, statistics, coding and foundational education accessible to first-generation and Dalit-Bahujan learners. He leads the institute's programmes, which include the free online Bridge Course in Hindi, the SARA Book Club and the annual Winter School, and teaches the Winter School's modules himself. He also invites guest speakers from around the world to teach at SARA without a fee, so that learners from marginalised communities can learn from leading researchers.

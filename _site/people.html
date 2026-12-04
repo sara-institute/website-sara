@@ -1,0 +1,1198 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.7.30">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>SARA Team – SARA Institute</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./images/logo-sara.png" rel="icon" type="image/png">
+<script src="site_libs/quarto-listing/list.min.js"></script>
+<script src="site_libs/quarto-listing/quarto-listing.js"></script>
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-de070a7b0ab54f8780927367ac907214.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-d8b7c90b7d7916de90b942d328fd3f9b.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="site_libs/quarto-contrib/iconify-1.0.7/iconify-icon.min.js"></script>
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<script>
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-people-grid .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-title','listing-image','listing-role','listing-group','listing-status','listing-year','listing-order',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
+      
+      searchColumns: ["listing-project","listing-website","listing-format","listing-execute","listing-language","listing-filters","listing-title-block-style","listing-toc","listing-page-layout","listing-title","listing-role","listing-group","listing-order","listing-image","listing-links","listing-path","listing-outputHref","listing-author","listing-description","listing-filename","listing-file-modified","listing-reading-time","listing-word-count","listing-year","listing-talk","listing-talk-link","listing-status"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-people-grid'] = new List('listing-people-grid', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
+  </script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN") {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="styles.css">
+<meta name="twitter:title" content="SARA Team – SARA Institute">
+<meta name="twitter:description" content="The trustees, volunteers and speakers who make SARA possible">
+<meta name="twitter:image" content="https://sara-edu.netlify.app/social-default.png">
+<meta name="twitter:creator" content="@sara_institute">
+<meta name="twitter:site" content="@sara_institute">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image-height" content="1165">
+<meta name="twitter:image-width" content="2859">
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">SARA Institute</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-about" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">About</span>
+    </a>
+    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-about">    
+        <li>
+    <a class="dropdown-item" href="./about.html">
+ <span class="dropdown-text">Mission</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./news.html">
+ <span class="dropdown-text">News</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./donate.html">
+ <span class="dropdown-text">Donate</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-data-schools" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Data Schools</span>
+    </a>
+    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-data-schools">    
+        <li>
+    <a class="dropdown-item" href="./summer.html">
+ <span class="dropdown-text">Summer School</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./winter.html">
+ <span class="dropdown-text">Winter School</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./bootcamp.html">
+ <span class="dropdown-text">March Bootcamp</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="./online.html"> 
+<span class="menu-text">Online Classes</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./book-club.html"> 
+<span class="menu-text">Book Club</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./workshops.html"> 
+<span class="menu-text">Collaborations</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="./people.html" aria-current="page"> 
+<span class="menu-text">Team</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+  <div id="quarto-announcement" data-announcement-id="8f05519bdfd6cf8cdf610f7e22fabb1b" class="alert alert-success hidden"><i class="bi bi-rocket quarto-announcement-icon"></i><div class="quarto-announcement-content">
+<p>Applications Open for ‘Statistics using R’ Dec 2026 <a href="https://sara-edu.netlify.app/winter/2026-rstats-winter/">more info</a></p>
+</div><i class="bi bi-x-lg quarto-announcement-action"></i></div>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content column-page" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">SARA Team</h1>
+<p class="subtitle lead">The trustees, volunteers and speakers who make SARA possible</p>
+</div>
+
+
+
+<div class="quarto-title-meta column-page">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="callout callout-style-simple callout-note">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-body-container">
+<p><strong>🚧 This page is under construction.</strong> Some profiles are still being added. Thank you for your patience.</p>
+</div>
+</div>
+</div>
+<!-- Filter bar. The cards below come from people/*.qmd (one file per person). -->
+<div class="people-filters">
+  <input type="search" id="people-search" class="people-search" placeholder="Search by name" aria-label="Search people">
+  <div class="people-chips" role="group" aria-label="Filter by group">
+    <button type="button" class="chip is-active" data-group="all">All</button>
+    <button type="button" class="chip" data-group="trustee">Trustees</button>
+    <button type="button" class="chip" data-group="volunteer">Volunteers</button>
+    <button type="button" class="chip" data-group="speaker">Speakers</button>
+  </div>
+  <div class="people-subchips" id="people-subchips" aria-live="polite"></div>
+</div>
+<p class="people-count" id="people-count" aria-live="polite"></p>
+<div id="listing-people-grid" class="quarto-listing quarto-listing-container-custom">
+<div class="people-grid list">
+
+  <a class="person-card" href="./profiles/01-trustee-ajay.html" data-group="trustee" data-status="" data-year="" data-name="dr. ajay kumar koli">
+    <span class="person-photo">
+      
+        <img src="./profiles/images/01-trustee-ajay.jpeg" alt="Dr. Ajay Kumar Koli" loading="lazy">
+      
+    </span>
+    <span class="person-meta">
+      <span class="person-tag person-tag-trustee">Trustee</span>
+      <span class="person-name">Dr. Ajay Kumar Koli</span>
+      <span class="person-role">President, SARA Ed. Trust</span>
+    </span>
+  </a>
+
+  <a class="person-card" href="./profiles/02-trustee-asha.html" data-group="trustee" data-status="" data-year="" data-name="asha singh">
+    <span class="person-photo">
+      
+        <img src="./profiles/images/02-trustee-asha.jpeg" alt="Asha Singh" loading="lazy">
+      
+    </span>
+    <span class="person-meta">
+      <span class="person-tag person-tag-trustee">Trustee</span>
+      <span class="person-name">Asha Singh</span>
+      <span class="person-role">Vice President, SARA Ed. Trust</span>
+    </span>
+  </a>
+
+  <a class="person-card" href="./profiles/05-trustee-anita.html" data-group="trustee" data-status="" data-year="" data-name="dr. anita kumar">
+    <span class="person-photo">
+      
+        <img src="./profiles/images/05-trustee-anita.jpeg" alt="Dr. Anita Kumar" loading="lazy">
+      
+    </span>
+    <span class="person-meta">
+      <span class="person-tag person-tag-trustee">Trustee</span>
+      <span class="person-name">Dr. Anita Kumar</span>
+      <span class="person-role">SARA Education Trust</span>
+    </span>
+  </a>
+
+  <a class="person-card" href="./profiles/03-trustee-kiran.html" data-group="trustee" data-status="" data-year="" data-name="dr. kiran lata">
+    <span class="person-photo">
+      
+        <img src="./profiles/images/03-trustee-kiran.jpeg" alt="Dr. Kiran Lata" loading="lazy">
+      
+    </span>
+    <span class="person-meta">
+      <span class="person-tag person-tag-trustee">Trustee</span>
+      <span class="person-name">Dr. Kiran Lata</span>
+      <span class="person-role">Treasurer, SARA Ed. Trust</span>
+    </span>
+  </a>
+
+  <a class="person-card" href="./profiles/08-trustee-dulichand.html" data-group="trustee" data-status="" data-year="" data-name="duli chand">
+    <span class="person-photo">
+      
+        <img src="./profiles/images/08-trustee-dulichand.png" alt="Duli Chand" loading="lazy">
+      
+    </span>
+    <span class="person-meta">
+      <span class="person-tag person-tag-trustee">Trustee</span>
+      <span class="person-name">Duli Chand</span>
+      <span class="person-role">SARA Education Trust</span>
+    </span>
+  </a>
+
+  <a class="person-card" href="./profiles/06-trustee-krishan.html" data-group="trustee" data-status="" data-year="" data-name="krishan tanwar">
+    <span class="person-photo">
+      
+        <img src="./profiles/images/06-trustee-krishan.jpeg" alt="Krishan Tanwar" loading="lazy">
+      
+    </span>
+    <span class="person-meta">
+      <span class="person-tag person-tag-trustee">Trustee</span>
+      <span class="person-name">Krishan Tanwar</span>
+      <span class="person-role">SARA Education Trust</span>
+    </span>
+  </a>
+
+  <a class="person-card" href="./profiles/04-trustee-lalit.html" data-group="trustee" data-status="" data-year="" data-name="lalit kumar">
+    <span class="person-photo">
+      
+        <img src="./profiles/images/04-trustee-lalit.jpeg" alt="Lalit Kumar" loading="lazy">
+      
+    </span>
+    <span class="person-meta">
+      <span class="person-tag person-tag-trustee">Trustee</span>
+      <span class="person-name">Lalit Kumar</span>
+      <span class="person-role">SARA Education Trust</span>
+    </span>
+  </a>
+
+  <a class="person-card" href="./profiles/09-trustee-rameshwar.html" data-group="trustee" data-status="" data-year="" data-name="rameshwar kataria">
+    <span class="person-photo">
+      
+        <img src="./profiles/images/09-trustee-rameshwar.jpg" alt="Rameshwar Kataria" loading="lazy">
+      
+    </span>
+    <span class="person-meta">
+      <span class="person-tag person-tag-trustee">Trustee</span>
+      <span class="person-name">Rameshwar Kataria</span>
+      <span class="person-role">SARA Education Trust</span>
+    </span>
+  </a>
+
+  <a class="person-card" href="./profiles/07-trustee-sultan.html" data-group="trustee" data-status="" data-year="" data-name="sultan singh">
+    <span class="person-photo">
+      
+        <img src="./profiles/images/07-trustee-sultan.jpg" alt="Sultan Singh" loading="lazy">
+      
+    </span>
+    <span class="person-meta">
+      <span class="person-tag person-tag-trustee">Trustee</span>
+      <span class="person-name">Sultan Singh</span>
+      <span class="person-role">Secretary, SARA Edu. Trust</span>
+    </span>
+  </a>
+
+  <a class="person-card" href="./profiles/cecilia-volunteer-2.html" data-group="volunteer speaker" data-status="present" data-year="" data-name="cecilia baldoni">
+    <span class="person-photo">
+      
+        <img src="./profiles/images/ceci-volunteer-2.jpg" alt="Cecilia Baldoni" loading="lazy">
+      
+    </span>
+    <span class="person-meta">
+      <span class="person-tag person-tag-volunteer">Volunteer · Speaker</span>
+      <span class="person-name">Cecilia Baldoni</span>
+      <span class="person-role">Konstanz, Germany</span>
+    </span>
+  </a>
+
+  <a class="person-card" href="./profiles/ivan-volunteer-3.html" data-group="volunteer" data-status="present" data-year="" data-name="ivan ćorić">
+    <span class="person-photo">
+      
+        <img src="./profiles/images/ivan-volunteer-3.jpeg" alt="Ivan Ćorić" loading="lazy">
+      
+    </span>
+    <span class="person-meta">
+      <span class="person-tag person-tag-volunteer">Volunteer</span>
+      <span class="person-name">Ivan Ćorić</span>
+      <span class="person-role">Zagreb, Croatia</span>
+    </span>
+  </a>
+
+  <a class="person-card" href="./profiles/samantha-volunteer-1.html" data-group="volunteer speaker" data-status="present" data-year="" data-name="samantha macbride">
+    <span class="person-photo">
+      
+        <img src="./profiles/images/samantha-volunteer-1.jpg" alt="Samantha MacBride" loading="lazy">
+      
+    </span>
+    <span class="person-meta">
+      <span class="person-tag person-tag-volunteer">Volunteer · Speaker</span>
+      <span class="person-name">Samantha MacBride</span>
+      <span class="person-role">New York, USA</span>
+    </span>
+  </a>
+
+  <a class="person-card" href="./profiles/saundarya-volunteer-4.html" data-group="volunteer" data-status="present" data-year="" data-name="saundarya">
+    <span class="person-photo">
+      
+        <img src="./profiles/images/saundarya-volunteer-4.jpg" alt="Saundarya" loading="lazy">
+      
+    </span>
+    <span class="person-meta">
+      <span class="person-tag person-tag-volunteer">Volunteer</span>
+      <span class="person-name">Saundarya</span>
+      <span class="person-role">Edinburgh, UK</span>
+    </span>
+  </a>
+
+  <a class="person-card" href="./profiles/bailey-speaker-14.html" data-group="speaker" data-status="" data-year="2026" data-name="bailey immel">
+    <span class="person-photo">
+      
+        <img src="./profiles/images/bailey-speaker.jpg" alt="Bailey Immel" loading="lazy">
+      
+    </span>
+    <span class="person-meta">
+      <span class="person-tag person-tag-speaker">Speaker 2026</span>
+      <span class="person-name">Bailey Immel</span>
+      <span class="person-role">Data Scientist, USA</span>
+    </span>
+  </a>
+
+  <a class="person-card" href="./profiles/jessica-speaker-13.html" data-group="speaker" data-status="" data-year="2026" data-name="jessica mar">
+    <span class="person-photo">
+      
+        <img src="./profiles/images/jessica-speaker.jpg" alt="Jessica Mar" loading="lazy">
+      
+    </span>
+    <span class="person-meta">
+      <span class="person-tag person-tag-speaker">Speaker 2026</span>
+      <span class="person-name">Jessica Mar</span>
+      <span class="person-role">Uni. of Queensland, Australia</span>
+    </span>
+  </a>
+
+  <a class="person-card" href="./profiles/kavitha-speaker-15.html" data-group="speaker" data-status="" data-year="2026" data-name="kavitha kannan">
+    <span class="person-photo">
+      
+        <img src="./profiles/images/kavitha-speaker.jpg" alt="Kavitha Kannan" loading="lazy">
+      
+    </span>
+    <span class="person-meta">
+      <span class="person-tag person-tag-speaker">Speaker 2026</span>
+      <span class="person-name">Kavitha Kannan</span>
+      <span class="person-role">Researcher, Germany</span>
+    </span>
+  </a>
+
+  <a class="person-card" href="./profiles/nikee-speaker-15.html" data-group="speaker" data-status="" data-year="2026" data-name="nikee silayach">
+    <span class="person-photo">
+      
+        <img src="./profiles/images/nikee-speaker.jpg" alt="Nikee Silayach" loading="lazy">
+      
+    </span>
+    <span class="person-meta">
+      <span class="person-tag person-tag-speaker">Speaker 2026</span>
+      <span class="person-name">Nikee Silayach</span>
+      <span class="person-role">CA &amp; Prof., India</span>
+    </span>
+  </a>
+
+  <a class="person-card" href="./profiles/ozan-speaker-12.html" data-group="speaker" data-status="" data-year="2026" data-name="ozan evkaya">
+    <span class="person-photo">
+      
+        <img src="./profiles/images/ozan-speaker.jpg" alt="Ozan Evkaya" loading="lazy">
+      
+    </span>
+    <span class="person-meta">
+      <span class="person-tag person-tag-speaker">Speaker 2026</span>
+      <span class="person-name">Ozan Evkaya</span>
+      <span class="person-role">Uni. of Edinburgh, UK</span>
+    </span>
+  </a>
+
+  <a class="person-card" href="./profiles/shivani-speaker-11.html" data-group="speaker" data-status="" data-year="2026" data-name="shivani srivastava">
+    <span class="person-photo">
+      
+        <img src="./profiles/images/shivani-speaker.jpg" alt="Shivani Srivastava" loading="lazy">
+      
+    </span>
+    <span class="person-meta">
+      <span class="person-tag person-tag-speaker">Speaker 2026</span>
+      <span class="person-name">Shivani Srivastava</span>
+      <span class="person-role">Data Scientist, India</span>
+    </span>
+  </a>
+
+  <a class="person-card" href="./profiles/anirban-speaker-10.html" data-group="speaker" data-status="" data-year="2025" data-name="anirban shaw">
+    <span class="person-photo">
+      
+        <img src="./profiles/images/anirban-speaker.jpg" alt="Anirban Shaw" loading="lazy">
+      
+    </span>
+    <span class="person-meta">
+      <span class="person-tag person-tag-speaker">Speaker 2025</span>
+      <span class="person-name">Anirban Shaw</span>
+      <span class="person-role">Director, Novratis</span>
+    </span>
+  </a>
+
+  <a class="person-card" href="./profiles/betsabe-speaker-8.html" data-group="speaker" data-status="" data-year="2025" data-name="betsabe l. cohen">
+    <span class="person-photo">
+      
+        <img src="./profiles/images/bitsy-speaker.jpg" alt="Betsabe L. Cohen" loading="lazy">
+      
+    </span>
+    <span class="person-meta">
+      <span class="person-tag person-tag-speaker">Speaker 2025</span>
+      <span class="person-name">Betsabe L. Cohen</span>
+      <span class="person-role">Uni. of Johannesburg</span>
+    </span>
+  </a>
+
+  <a class="person-card" href="./profiles/lito-speaker-9.html" data-group="speaker" data-status="" data-year="2025" data-name="lito p. cruz">
+    <span class="person-photo">
+      
+        <img src="./profiles/images/lito-speaker.png" alt="Lito P. Cruz" loading="lazy">
+      
+    </span>
+    <span class="person-meta">
+      <span class="person-tag person-tag-speaker">Speaker 2025</span>
+      <span class="person-name">Lito P. Cruz</span>
+      <span class="person-role">Sleekersoft, Australia</span>
+    </span>
+  </a>
+
+  <a class="person-card" href="./profiles/wolf-speaker-7.html" data-group="speaker" data-status="" data-year="2025" data-name="wolf riepl">
+    <span class="person-photo">
+      
+        <img src="./profiles/images/wolf-speaker.jpg" alt="Wolf Riepl" loading="lazy">
+      
+    </span>
+    <span class="person-meta">
+      <span class="person-tag person-tag-speaker">Speaker 2025</span>
+      <span class="person-name">Wolf Riepl</span>
+      <span class="person-role">Statistik, Germany</span>
+    </span>
+  </a>
+
+  <a class="person-card" href="./profiles/babu-speaker-1.html" data-group="speaker" data-status="" data-year="2024" data-name="babu geroge">
+    <span class="person-photo">
+      
+        <img src="./profiles/images/babu-speaker-1.png" alt="Babu Geroge" loading="lazy">
+      
+    </span>
+    <span class="person-meta">
+      <span class="person-tag person-tag-speaker">Speaker 2024</span>
+      <span class="person-name">Babu Geroge</span>
+      <span class="person-role">Alcorn State University, USA</span>
+    </span>
+  </a>
+
+  <a class="person-card" href="./profiles/damni-speaker-2.html" data-group="speaker" data-status="" data-year="2024" data-name="damni kain">
+    <span class="person-photo">
+      
+        <img src="./profiles/images/damni-speaker-2.jpg" alt="Damni Kain" loading="lazy">
+      
+    </span>
+    <span class="person-meta">
+      <span class="person-tag person-tag-speaker">Speaker 2024</span>
+      <span class="person-name">Damni Kain</span>
+      <span class="person-role">Uni. of Cambridge, UK</span>
+    </span>
+  </a>
+
+  <a class="person-card" href="./profiles/deepak-speaker-4.html" data-group="speaker" data-status="" data-year="2024" data-name="deepak malghan">
+    <span class="person-photo">
+      
+        <img src="./profiles/images/deepak-speaker.jpg" alt="Deepak Malghan" loading="lazy">
+      
+    </span>
+    <span class="person-meta">
+      <span class="person-tag person-tag-speaker">Speaker 2024</span>
+      <span class="person-name">Deepak Malghan</span>
+      <span class="person-role">Professor, IIM Bangalore</span>
+    </span>
+  </a>
+
+  <a class="person-card" href="./profiles/gopinath-speaker-5.html" data-group="speaker" data-status="" data-year="2024" data-name="gopinath a.">
+    <span class="person-photo">
+      
+        <img src="./profiles/images/gopinath-speaker.jpg" alt="Gopinath A." loading="lazy">
+      
+    </span>
+    <span class="person-meta">
+      <span class="person-tag person-tag-speaker">Speaker 2024</span>
+      <span class="person-name">Gopinath A.</span>
+      <span class="person-role">PhD, IIM Bangalore</span>
+    </span>
+  </a>
+
+  <a class="person-card" href="./profiles/jay-speaker-3.html" data-group="speaker" data-status="" data-year="2024" data-name="jay choudhari">
+    <span class="person-photo">
+      
+        <img src="./profiles/images/jay-speaker.jpg" alt="Jay Choudhari" loading="lazy">
+      
+    </span>
+    <span class="person-meta">
+      <span class="person-tag person-tag-speaker">Speaker 2024</span>
+      <span class="person-name">Jay Choudhari</span>
+      <span class="person-role">Uni. of Edinburgh, UK</span>
+    </span>
+  </a>
+
+  <a class="person-card" href="./profiles/tankiso-speaker-6.html" data-group="speaker" data-status="" data-year="2024" data-name="tankiso moloi">
+    <span class="person-photo">
+      
+        <img src="./profiles/images/tankiso-speaker.jpg" alt="Tankiso Moloi" loading="lazy">
+      
+    </span>
+    <span class="person-meta">
+      <span class="person-tag person-tag-speaker">Speaker 2024</span>
+      <span class="person-name">Tankiso Moloi</span>
+      <span class="person-role">Uni. of Johannesburg</span>
+    </span>
+  </a>
+
+</div>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
+<p class="people-empty" id="people-empty" hidden="">No one matches this filter yet.</p>
+<script>
+(function () {
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.person-card'));
+  var chips = document.querySelectorAll('.people-chips .chip');
+  var sub = document.getElementById('people-subchips');
+  var search = document.getElementById('people-search');
+  var count = document.getElementById('people-count');
+  var empty = document.getElementById('people-empty');
+  var state = { group: 'all', sub: 'all', q: '' };
+  // a person can belong to several groups / years, stored as "volunteer speaker"
+  function has(list, word) { return (' ' + list + ' ').indexOf(' ' + word + ' ') > -1; }
+
+  function subOptions(group) {
+    if (group === 'volunteer') return [['all', 'All'], ['present', 'Present'], ['past', 'Past']];
+    if (group === 'speaker') {
+      var years = {};
+      cards.forEach(function (c) {
+        if (has(c.dataset.group, 'speaker')) c.dataset.year.split(' ').forEach(function (y) { if (y) years[y] = 1; });
+      });
+      var list = Object.keys(years).sort(function (a, b) { return b - a; });
+      return [['all', 'All years']].concat(list.map(function (y) { return [y, y]; }));
+    }
+    return [];
+  }
+
+  function drawSub() {
+    sub.innerHTML = '';
+    subOptions(state.group).forEach(function (o) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'chip chip-sub' + (state.sub === o[0] ? ' is-active' : '');
+      b.textContent = o[1];
+      b.addEventListener('click', function () { state.sub = o[0]; apply(); });
+      sub.appendChild(b);
+    });
+  }
+
+  function matches(c) {
+    if (state.group !== 'all' && !has(c.dataset.group, state.group)) return false;
+    if (state.sub !== 'all') {
+      if (state.group === 'volunteer' && c.dataset.status !== state.sub) return false;
+      if (state.group === 'speaker' && !has(c.dataset.year, state.sub)) return false;
+    }
+    if (state.q && c.dataset.name.indexOf(state.q) === -1) return false;
+    return true;
+  }
+
+  function apply() {
+    var shown = 0;
+    cards.forEach(function (c) { var ok = matches(c); c.hidden = !ok; if (ok) shown++; });
+    chips.forEach(function (c) { c.classList.toggle('is-active', c.dataset.group === state.group); });
+    drawSub();
+    count.textContent = shown + (shown === 1 ? ' person' : ' people');
+    empty.hidden = shown !== 0;
+    try {
+      var p = new URLSearchParams();
+      if (state.group !== 'all') p.set('group', state.group);
+      if (state.sub !== 'all') p.set('sub', state.sub);
+      history.replaceState(null, '', p.toString() ? '?' + p.toString() : location.pathname);
+    } catch (e) {}
+  }
+
+  chips.forEach(function (c) {
+    c.addEventListener('click', function () { state.group = c.dataset.group; state.sub = 'all'; apply(); });
+  });
+  search.addEventListener('input', function () { state.q = search.value.trim().toLowerCase(); apply(); });
+
+  try {
+    var p = new URLSearchParams(location.search);
+    if (p.get('group')) state.group = p.get('group');
+    if (p.get('sub')) state.sub = p.get('sub');
+  } catch (e) {}
+  apply();
+})();
+</script>
+
+
+
+
+<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+        const codeEl = trigger.previousElementSibling.cloneNode(true);
+        for (const childEl of codeEl.children) {
+          if (isCodeAnnotation(childEl)) {
+            childEl.remove();
+          }
+        }
+        return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/sara-edu\.netlify\.app\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>SARA Institute © 2026</p>
+</div>   
+    <div class="nav-footer-center">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item">
+    <a class="nav-link" href="https://bsky.app/profile/sarainstitute.bsky.social">
+<p><iconify-icon inline="" icon="fa6-brands:bluesky"></iconify-icon></p>
+</a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://twitter.com/sara_institute">
+      <i class="bi bi-twitter-x" role="img" aria-label="Twitter">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://www.instagram.com/sara_data_sci/">
+      <i class="bi bi-instagram" role="img" aria-label="Twitter">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/sara-institute">
+      <i class="bi bi-github" role="img" aria-label="GitHub">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://www.linkedin.com/company/sara-institute/">
+      <i class="bi bi-linkedin" role="img" aria-label="LinkedIn">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://www.youtube.com/@SARADataScience">
+      <i class="bi bi-youtube" role="img" aria-label="YouTube">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://whatsapp.com/channel/0029Va4r7rGLCoWycMwThl2J">
+      <i class="bi bi-whatsapp" role="img" aria-label="WhatsApp">
+</i> 
+    </a>
+  </li>  
+</ul>
+    </div>
+    <div class="nav-footer-right">
+<p><a href="./privacy.html">Privacy</a> | <a href="./terms.html">Terms &amp; Conditions</a></p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

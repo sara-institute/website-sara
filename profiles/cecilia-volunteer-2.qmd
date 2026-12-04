@@ -1,0 +1,22 @@
+---
+title: "Cecilia Baldoni"
+role: "Konstanz, Germany"
+group: [volunteer, speaker]
+#year: [2024, 2025]
+status: present
+order: 1
+image: images/ceci-volunteer-2.jpg
+links:
+  linkedin: "https://www.linkedin.com/"
+  x: "https://x.com/"
+  website: "https://example.org"
+  email: "name@example.org"
+---
+
+Cecilia "Ceci" Baldoni is an Italian scientist, writer and illustrator based in Germany. She holds a PhD in neuroscience and behavioural ecology. After almost ten years in academia, she moved into industry in 2026 and now works in scientific marketing in the medical field.
+
+Ceci teaches, mentors and advocates for open science. She is curious about how people think and work, and loves science communication and personal knowledge management. Whenever she wants to understand something better, including herself, she tends to build a system for it.
+
+## Contribution to SARA
+
+Ceci began her journey with SARA by conducting online statistics sessions at the Winter Schools. She is now one of SARA's strongest pillars of support, advising on all of its future plans, including the Bridge Courses and the SARA Circle Network.
