@@ -1,22 +1,42 @@
 ---
-title: "Cecilia Baldoni"
+title: "Dr. Cecilia Baldoni"
 role: "Konstanz, Germany"
 group: [volunteer, speaker]
 #year: [2024, 2025]
 status: present
-order: 1
+order: 2
 image: images/ceci-volunteer-2.jpg
+talk: "Data Wrangling with the {tidyverse}"
+talk-link: "https://youtu.be/KcyZRyf2VKM?si=GD-18ng6QJlKfjOu"
 links:
-  linkedin: "https://www.linkedin.com/"
-  x: "https://x.com/"
-  website: "https://example.org"
-  email: "name@example.org"
+  linkedin: "https://www.linkedin.com/in/cecilia-baldoni/"
+  # x: "https://x.com/"
+  # website: "https://example.org"
+  # email: "name@example.org"
 ---
 
 Cecilia "Ceci" Baldoni is an Italian scientist, writer and illustrator based in Germany. She holds a PhD in neuroscience and behavioural ecology. After almost ten years in academia, she moved into industry in 2026 and now works in scientific marketing in the medical field.
 
 Ceci teaches, mentors and advocates for open science. She is curious about how people think and work, and loves science communication and personal knowledge management. Whenever she wants to understand something better, including herself, she tends to build a system for it.
 
-## Contribution to SARA
-
 Ceci began her journey with SARA by conducting online statistics sessions at the Winter Schools. She is now one of SARA's strongest pillars of support, advising on all of its future plans, including the Bridge Courses and the SARA Circle Network.
+
+{{< video https://youtu.be/KcyZRyf2VKM?si=GD-18ng6QJlKfjOu >}}
+
+{{< video https://youtu.be/ZsjCiVs50o0?si=m4AeVIjVGM5TinJg >}}
+
+{{< video https://youtu.be/-gZgXS1xemI?si=dOKZJsLFWZuVMptI >}}
+
+{{< video https://youtu.be/5RdW2OMgt1g?si=QBbtepAVFDvrMXxB >}}
+
+{{< video https://youtu.be/ZaOCmSQ0NYU?si=s_b0lsVsbzeK84xK >}}
+
+{{< video https://youtu.be/FHjcxPkxQgY?si=USGMwSenlwJAsbH_ >}}
+
+{{< video https://youtu.be/M4VmU07gjp0?si=7z3UMHatJsseLYy_ >}}
+
+## SARA Book Club
+
+{{< video https://youtu.be/3FiG1TcJ1f8?si=SoyelVmRa0X2DjIi >}}
+
+{{< video https://youtu.be/5EUw2vOy9TE?si=ePkwuBf2b-eEchht >}}

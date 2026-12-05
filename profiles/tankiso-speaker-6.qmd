@@ -1,23 +1,19 @@
 ---
-title: "Tankiso Moloi"
+title: "Prof. Tankiso Moloi"
 role: "Uni. of Johannesburg"
 group: speaker
 year: 2024
 order: 1
 image: images/tankiso-speaker.jpg
-talk: "Visualising Spatial Data in R"
-talk-link: "https://www.youtube.com/"
+#talk: "Visualising Spatial Data in R"
+#talk-link: "https://www.youtube.com/"
 links:
-  linkedin: "https://www.linkedin.com/"
-  x: "https://x.com/"
-  website: "https://example.org"
-  email: "name@example.org"
+  linkedin: "https://linkedin.com/in/tankiso-moloi-ca-sa-cpa-australia-fcma-cgma-massaf-b9443615"
+  # x: "https://x.com/"
+  # website: "https://example.org"
+  # email: "name@example.org"
 ---
 
-This is a sample biography for **Dr. Sample Speaker One**. Replace this text with two or three
-short paragraphs: who they are, how they are connected with SARA, and what they
-have done for the institute.
+Dr. Tankiso is the Executive Dean of the College of Business and Economics, with a decade of experience in higher education and earlier roles in finance and mining. His research covers digital transformation, artificial intelligence, financial and non-financial reporting, and risk management, with publications from Springer, Palgrave, De Gruyter, LexisNexis and JUTA.
 
-## Contribution to SARA
-
-Write a few lines here, or delete this section.
+He has guided over 20 doctoral graduates, numerous master's students and over 90 honours students to completion, and has secured more than ZAR 26 million in research and skills development grants. He is a Chartered Accountant (South Africa) and a Global Chartered Management Accountant (CGMA).

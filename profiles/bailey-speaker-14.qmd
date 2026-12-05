@@ -1,23 +1,21 @@
 ---
-title: "Bailey Immel"
+title: "Dr. Bailey Immel"
 role: "Data Scientist, USA"
 group: speaker
 year: 2026
 order: 1
 image: images/bailey-speaker.jpg
-talk: "Visualising Spatial Data in R"
-talk-link: "https://www.youtube.com/"
+talk: "Quantitative Data Analysis using R"
+talk-link: "https://youtu.be/vkoABKO9cgA?si=Q-A-02QsJYzUMrMm"
 links:
-  linkedin: "https://www.linkedin.com/"
-  x: "https://x.com/"
-  website: "https://example.org"
-  email: "name@example.org"
+  linkedin: "https://www.linkedin.com/in/bailey-immel-phd/"
+  # x: "https://x.com/"
+  # website: "https://example.org"
+  # email: "name@example.org"
 ---
 
-This is a sample biography for **Dr. Sample Speaker One**. Replace this text with two or three
-short paragraphs: who they are, how they are connected with SARA, and what they
-have done for the institute.
+Dr. Bailey Immel is a data and analytics professional with a PhD in social psychology. Bailey is interested in the intersection of data, human behaviour and decision-making. Their work has moved from academic research to business analytics, using quantitative analysis to understand customers, improve processes and help organisations make better decisions. Bailey especially enjoys turning messy, complex data into something people can actually use.
 
-## Contribution to SARA
+A background in social psychology gives Bailey a distinct view of analytics: an interest not only in what the data says, but in how people interpret information, make decisions and respond to the insights found. Bailey has also applied these skills outside traditional corporate settings, working with small organisations on analytics and strategic decision-making, including customer engagement and community insights, and wants to keep supporting organisations that have valuable data but limited resources or expertise.
 
-Write a few lines here, or delete this section.
+Outside work, Bailey is a runner, outdoors person, mentor and wildlife and conservation enthusiast, and is always glad to connect with people in analytics, behavioural science, education, conservation and community-focused organisations.

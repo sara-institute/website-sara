@@ -5,19 +5,15 @@ group: speaker
 year: 2026
 order: 1
 image: images/shivani-speaker.jpg
-talk: "Visualising Spatial Data in R"
-talk-link: "https://www.youtube.com/"
+talk: "Interdisciplinary Research as a way forward"
+#talk-link: "https://www.youtube.com/"
 links:
   linkedin: "https://www.linkedin.com/"
-  x: "https://x.com/"
-  website: "https://example.org"
-  email: "name@example.org"
+  # x: "https://x.com/"
+  # website: "https://example.org"
+  # email: "name@example.org"
 ---
 
-This is a sample biography for **Dr. Sample Speaker One**. Replace this text with two or three
-short paragraphs: who they are, how they are connected with SARA, and what they
-have done for the institute.
+Shivani connects things that were not originally designed to be connected: methods from different fields, seemingly unrelated datasets, and ways of framing problems borrowed from disciplines far outside the one Shivani started in. Shivani takes these pieces apart, finds the useful common thread, and puts them back together into solutions that are both rigorous and unconventional.
 
-## Contribution to SARA
-
-Write a few lines here, or delete this section.
+Shivani works at the intersection of unconventional data, rigorous analysis and creative problem-solving, especially on problems where the obvious method is not necessarily the interesting one. More of the work can be seen at shivani-srivastava.github.io.

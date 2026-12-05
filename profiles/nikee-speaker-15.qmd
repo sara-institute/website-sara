@@ -1,23 +1,19 @@
 ---
-title: "Nikee Silayach"
-role: "CA & Prof., India"
+title: "Dr. Nikee Silayach"
+role: "CA & Assist. Prof., India"
 group: speaker
 year: 2026
 order: 1
 image: images/nikee-speaker.jpg
-talk: "Visualising Spatial Data in R"
-talk-link: "https://www.youtube.com/"
+talk: "Qualitative Research using R"
+#talk-link: "https://www.youtube.com/"
 links:
-  linkedin: "https://www.linkedin.com/"
-  x: "https://x.com/"
-  website: "https://example.org"
-  email: "name@example.org"
+  linkedin: "https://www.linkedin.com/in/nikee-silayach-a13623231/"
+  # x: "https://x.com/"
+  # website: "https://example.org"
+  # email: "name@example.org"
 ---
 
-This is a sample biography for **Dr. Sample Speaker One**. Replace this text with two or three
-short paragraphs: who they are, how they are connected with SARA, and what they
-have done for the institute.
+Dr. Nikee Silayach is an Assistant Professor in the Department of Business Administration, Faculty of Management, Commerce & Arts, at Manipal University Jaipur. She holds a PhD in Management (Economics and Public Policy) from IIT Jodhpur, and is also a Chartered Accountant (ICAI, 2022). She earned her M.Com. from the University of Rajasthan and her B.Com. from Maharani's College, Jaipur.
 
-## Contribution to SARA
-
-Write a few lines here, or delete this section.
+Her research interests are the economics of crime, development economics, public policy and causal analysis. Her published work includes a spatial analysis of cross-border crime dynamics across Indian states (Millennial Asia), a study of consumer satisfaction with AI companion applications (Journal of Retailing and Consumer Services, 2025), a machine learning study of institutional effectiveness and economic development (American Journal of Economics and Sociology, 2025), and research on public response to sexual violence in immersive digital spaces (Computers in Human Behavior, 2025). Since 2022 she has also worked as an analyst at the Trust in Pink Foundation in Pune, on breast cancer awareness and data analysis.

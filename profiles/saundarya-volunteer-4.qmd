@@ -3,7 +3,7 @@ title: "Saundarya"
 role: "Edinburgh, UK"
 group: volunteer
 status: present
-order: 1
+order: 3
 image: images/saundarya-volunteer-4.jpg
 links:
   linkedin: "https://www.linkedin.com/"

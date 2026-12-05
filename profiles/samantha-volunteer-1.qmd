@@ -1,5 +1,5 @@
 ---
-title: "Samantha MacBride"
+title: "Dr. Samantha MacBride"
 role: "New York, USA"
 group: [volunteer, speaker]
 status: present

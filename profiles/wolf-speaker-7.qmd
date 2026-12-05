@@ -5,19 +5,15 @@ group: speaker
 year: 2025
 order: 1
 image: images/wolf-speaker.jpg
-talk: "Visualising Spatial Data in R"
-talk-link: "https://www.youtube.com/"
+talk: "Functional Programming in R and tidyverse"
+talk-link: "https://youtu.be/TOE_0HJNpIY?si=NBljsU8CtiQ9xsOX"
 links:
-  linkedin: "https://www.linkedin.com/"
-  x: "https://x.com/"
-  website: "https://example.org"
-  email: "name@example.org"
+  linkedin: "https://www.linkedin.com/in/wolfriepl/"
+  # x: "https://x.com/"
+  # website: "https://example.org"
+  # email: "name@example.org"
 ---
 
-This is a sample biography for **Dr. Sample Speaker One**. Replace this text with two or three
-short paragraphs: who they are, how they are connected with SARA, and what they
-have done for the institute.
+Mr. Wolf is a vocational school teacher for IT specialists. He is also a trainer in R programming, data analysis and statistics, with many years of experience designing and delivering more than 100 workshops, most of them longer than one day. Earlier in his career he carried out many data analysis projects using R, and before that SPSS, Stata and Excel, including VBA programming.
 
-## Contribution to SARA
-
-Write a few lines here, or delete this section.
+He has given talks and presentations on Understanding Machine Learning (it Trainingshaus Dresden, May 2024) and Automating Data Analysis Reporting using R and Quarto (Data Science Darmstadt, May 2023).

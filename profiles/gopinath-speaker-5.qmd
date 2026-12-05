@@ -1,23 +1,19 @@
 ---
-title: "Gopinath A."
-role: "PhD, IIM Bangalore"
+title: "Dr. Gopinath A."
+role: "Assist. Prof., IIM Udaipur"
 group: speaker
 year: 2024
 order: 1
 image: images/gopinath-speaker.jpg
-talk: "Visualising Spatial Data in R"
-talk-link: "https://www.youtube.com/"
+talk: "Improving First-Generation College Students’ Education and Employment Outcomes"
+#talk-link: "https://www.youtube.com/"
 links:
-  linkedin: "https://www.linkedin.com/"
-  x: "https://x.com/"
-  website: "https://example.org"
-  email: "name@example.org"
+  linkedin: "https://www.linkedin.com/in/connect-gopinath/"
+  # x: "https://x.com/"
+  # website: "https://example.org"
+  # email: "name@example.org"
 ---
 
-This is a sample biography for **Dr. Sample Speaker One**. Replace this text with two or three
-short paragraphs: who they are, how they are connected with SARA, and what they
-have done for the institute.
+Dr. Gopinath Annadurai works in Economics and Development Studies at the Indian Institute of Management Udaipur. He holds a PhD in Public Policy from the Indian Institute of Management Bangalore, a Master's in Local Governance and Development from the RG National Institute of Youth Development, Chennai, and a B.Tech. in Rubber and Plastics Technology from Anna University, Chennai.
 
-## Contribution to SARA
-
-Write a few lines here, or delete this section.
+His research interests are social mobility, spatial inequality, the political economy of development and local governance. He teaches public policy, econometrics, Indian society and politics, and ethics and responsible business.
