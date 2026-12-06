@@ -5,13 +5,21 @@ group: [volunteer, speaker]
 status: present
 order: 1
 image: images/samantha-volunteer-1.jpg
+talk: "A Visual Approach to Data Visualisation"
+talk-link: "https://youtu.be/bfzyOmoIeBc?si=pumX7_ENeFQ83IuK"
 links:
-  linkedin: "https://www.linkedin.com/"
-  x: "https://x.com/"
-  website: "https://example.org"
-  email: "name@example.org"
+  linkedin: "https://www.linkedin.com/in/samantha-macbride-1664815/"
+  #x: "https://x.com/"
+  website: "https://www.baruch.cuny.edu/profiles/faculty/Samantha-Macbride"
+  #email: "name@example.org"
 ---
 
 Dr. Samantha MacBride teaches at the Marxe School of Public and International Affairs, Baruch College, City University of New York. She is a social scientist with academic and applied experience in all aspects of waste management. Her 2012 book, Recycling Reconsidered (MIT Press), is a critical evaluation of the history of recycling in the USA.
 
 Her geographic specialisation is the United States generally, and New York State and City in particular, with some comparative research on the UK and Italy. Samantha is an avid composter and an advisor to a grassroots community organisation that specialises in composting, environmental education and growing.
+
+{{< video https://youtu.be/bfzyOmoIeBc?si=pumX7_ENeFQ83IuK >}}
+
+{{< video https://youtu.be/tWGlAXTwr8Q?si=z4AB-6J6qg1224fT >}}
+
+{{< video https://youtu.be/T6EDOfn4fyY?si=R5-P2nyaTSG0etW9 >}}

@@ -1,0 +1,19 @@
+---
+title: "Neha Urade"
+role: "Data Scientist, India"
+group: speaker
+year: 2024
+order: 1
+image: images/neha-speaker.jpg
+talk: "SARA 1st Anniversary Talk 2024"
+talk-link: "https://youtu.be/kg550DoQz0w?si=8akh_DjUk1yQE3Rw"
+links:
+   linkedin: "https://www.linkedin.com/in/neha-urade-142233214/"
+  # x: "https://x.com/"
+  # website: "https://example.org"
+  # email: "name@example.org"
+---
+
+Neha was a speaker at SARA's first anniversary.
+
+Neha Urade is a data science professional with over six years of experience in building optimised algorithms and models that solve complex problems and improve accuracy. Her skills include prompt engineering, generative AI and LLM modelling, model fine-tuning, data analysis, machine learning and business understanding. She has a proven ability to deliver innovative solutions for high-profile clients in dynamic and challenging environments.

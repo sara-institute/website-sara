@@ -266,4 +266,4 @@ Keep a screenshot of your successful payment.
 
 Scan this QR code to open the registration form or click on this link [https://forms.gle/EEne7qCCUX7LstpN6](https://forms.gle/EEne7qCCUX7LstpN6)
 
-![](images/flyer.jpeg)
+![](images/flyer.jpeg){width="50%"}

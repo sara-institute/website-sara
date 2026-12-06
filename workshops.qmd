@@ -47,6 +47,9 @@ At SARA Institute of Data Science, we partner with universities, colleges, insti
     <div class="logo-item">
       <img src="images/logos/du.png" alt="Delhi University" style="max-height: 100px;">
     </div>
+        <div class="logo-item">
+      <img src="images/logos/sgt.jpg" alt="SGT University" style="max-height: 100px;">
+    </div>
   </div>
 </div>
 ```

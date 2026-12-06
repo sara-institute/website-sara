@@ -1,0 +1,21 @@
+---
+title: "Kenneth Minor"
+role: "Chef - Author, NY USA"
+group: speaker
+year: 2025
+order: 1
+image: images/kenneth-speaker.jpg
+talk: "Recognizing Stress"
+talk-link: "https://youtu.be/X5Z_etFguEk?si=WOgE1HSMKkYS9oXx"
+links:
+   linkedin: "https://www.linkedin.com/in/chef-kenny-minor-526ba4148/"
+  # x: "https://x.com/"
+  # website: "https://example.org"
+  # email: "name@example.org"
+---
+
+Kenneth "Kenny" Minor is a nationally recognised chef, wellness coach, TEDx speaker and author. He helps organisations build healthier, more connected and higher-performing teams through food, culture and wellness.
+
+His work treats food as infrastructure, not a perk, and addresses burnout, disengagement and inequity where culture, care and performance meet. He turns employee wellness into a cohesive ecosystem, using food as a strategic tool to build connection, resilience and measurable change. He partners with Fortune 500 companies, state initiatives, nonprofits and global organisations to design inclusive, food-centred wellness experiences that support employee engagement, mental health and retention.
+
+{{< video https://youtu.be/X5Z_etFguEk?si=WOgE1HSMKkYS9oXx >}}

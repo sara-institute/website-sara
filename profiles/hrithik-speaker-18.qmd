@@ -1,0 +1,20 @@
+---
+title: "Hrithik Auchar"
+role: "Data Scientist, India"
+group: speaker
+year: 2025
+order: 1
+image: images/hrithik-speaker.jpg
+talk: "Introduction to Python Programming"
+talk-link: "https://youtu.be/TU1Bt-3I8pY?si=Mx9NDxrFPT3Donuj"
+links:
+  linkedin: "https://www.linkedin.com/in/hvauchar/"
+  # x: "https://x.com/"
+  # website: "https://example.org"
+  # email: "name@example.org"
+---
+
+
+{{< video https://youtu.be/TU1Bt-3I8pY?si=Mx9NDxrFPT3Donuj >}}
+
+{{< video https://youtu.be/uOPhO4jwMQI?si=-Yv0vfSvjQjwEp15 >}}

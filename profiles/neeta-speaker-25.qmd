@@ -1,0 +1,24 @@
+---
+title: "Prof. Neeta Singh"
+role: "Gautam Buddha University, India"
+group: speaker
+year: 2025
+order: 1
+image: images/neeta-speaker.png
+talk: "SARA 2nd Anniversary Talk 2025"
+talk-link: "https://youtu.be/qCebNeO0Q1U?si=TOvOr6eM8YUjhBiC"
+links:
+   linkedin: "https://www.linkedin.com/in/dr-neeta-singh-7919081a/"
+  # x: "https://x.com/"
+  # website: "https://example.org"
+  # email: "name@example.org"
+---
+
+Dr. Singh was a speaker at SARA's second anniversary.
+
+Dr. Neeta Singh has been a faculty member at the University School of Information and Communication Technology (USICT), Gautam Buddha University, Greater Noida, since 2009. She earned her PhD in Computer Science from the Centre for Information and Decision Sciences, Dr. B.R. Ambedkar University (formerly Agra University), in 2007, and received the Best Paper Award from Bharat Ganita Parishad in the Applied Mathematics category for her doctoral research.
+
+Her research interests include mobile computing, cellular and wireless communication networks, applied probability, queueing theory, stochastic modelling and performance analysis of computer and communication systems. With over 15 years of experience in teaching, research and academic administration, she has supervised more than 70 M.Tech. dissertations and 8 PhD scholars. She has published widely in reputed international journals and conferences, and is the author of Traffic Management Models for Wireless Communication Network (LAP Lambert Academic Publishing).
+
+
+{{< video https://youtu.be/qCebNeO0Q1U?si=TOvOr6eM8YUjhBiC >}}

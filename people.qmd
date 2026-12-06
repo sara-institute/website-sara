@@ -14,7 +14,7 @@ listing:
 ---
 
 ::: {.callout-note appearance="simple"}
-**🚧 This page is under construction.** Some profiles are still being added. Thank you for your patience.
+**This page is under active review.** Thank you for your patience.
 :::
 
 <!-- Filter bar. The cards below come from people/*.qmd (one file per person). -->

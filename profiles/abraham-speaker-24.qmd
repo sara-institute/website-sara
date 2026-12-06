@@ -1,0 +1,22 @@
+---
+title: "Abraham George"
+role: "Uni. College of London, UK"
+group: speaker
+year: 2025
+order: 1
+image: images/abraham-speaker.jpeg
+talk: "Your CV your Future"
+talk-link: "https://youtu.be/1aJuwZ6QNqA?si=J0D45tG9itwJlQ2B"
+links:
+   linkedin: "https://www.linkedin.com/in/abrahamg125/"
+  # x: "https://x.com/"
+  # website: "https://example.org"
+  # email: "name@example.org"
+---
+
+Abraham George recently completed an MRes in Brain Sciences at UCL's Division of Psychiatry, where Abraham investigated the effects of psilocybin on cognitive flexibility and rumination. The work combines experimental design and behavioural methods with a growing toolkit in neuroimaging (fMRI and EEG).
+
+Abraham is currently working on a natural language processing project to study psychedelic phenomenology. Broader interests include neuroethics and drug policy, particularly decriminalisation and harm reduction.
+
+
+{{< video https://youtu.be/1aJuwZ6QNqA?si=J0D45tG9itwJlQ2B >}}

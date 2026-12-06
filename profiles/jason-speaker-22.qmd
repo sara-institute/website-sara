@@ -1,0 +1,21 @@
+---
+title: "Jason Forrest"
+role: "Data Visualization Expert, USA"
+group: speaker
+year: 2025
+order: 1
+image: images/jason-speaker.jpg
+talk: "Life, Universe and Data Visualization"
+talk-link: "https://youtu.be/PqykNOilum4?si=2WfwpfLsSxo15LXF"
+links:
+   linkedin: "https://www.linkedin.com/in/jasonforrestftw/"
+  # x: "https://x.com/"
+  # website: "https://example.org"
+  # email: "name@example.org"
+---
+
+Jason Forrest is a data visualisation and design leader whose work connects business, culture and public discourse. He turns complex information into human-centred visual stories that build community, reveal shared histories and create new opportunities for entrepreneurship.
+
+He is a former McKinsey Associate Partner and director of its Data Visualization Lab, and the co-founder and former editor-in-chief of Nightingale, the journal of the Data Visualization Society. Today his work spans three platforms: the Jason Forrest Agency, a studio that designs data experiences and interactive tools for Fortune 100 companies, NGOs and cultural institutions; Data Vandals, a public art collaboration that turns cities into data canvases through sculpture, murals and installations; and the MPS Data Visualization & Communication program at the School of Visual Arts, where he is the founding chair.
+
+{{< video https://youtu.be/PqykNOilum4?si=2WfwpfLsSxo15LXF >}}

@@ -1,0 +1,23 @@
+---
+title: "Ihar Yanouski"
+role: "Data Visualization Specialist, Belarus"
+group: speaker
+year: 2025
+order: 1
+image: images/ihar-speaker.jpg
+talk: "Visualising Data using D3.JS"
+talk-link: "https://youtu.be/tVAjF38MU-M?si=c0zQsD-dm392kzpD"
+links:
+  linkedin: "https://www.linkedin.com/in/iharyanouski/"
+  # x: "https://x.com/"
+  # website: "https://example.org"
+  # email: "name@example.org"
+---
+
+Ihar is a creative data visualisation designer and developer who builds interactive custom charts using Svelte and D3.js. Ihar explains analytical findings through graphs, charts and visualisations, crafting unique pieces for a specific audience and communication need.
+
+The work includes engaging data visualisations, data-rich exploratory tools, interactive visual references, print and web reports, analytical maps and cartograms, scrollytelling explainers and infographic posters.
+
+{{< video https://youtu.be/tVAjF38MU-M?si=c0zQsD-dm392kzpD >}}
+
+{{< video https://youtu.be/f0LsuyJ4nT0?si=XCEFquyX62K6SSbC >}}

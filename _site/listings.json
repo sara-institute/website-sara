@@ -8,8 +8,40 @@
     ]
   },
   {
+    "listing": "/online.html",
+    "items": [
+      "/online/2026-08-20-sapiens/index.html",
+      "/online/2025-10-24-d3-viz-course/index.html",
+      "/online/2025-06-18-excel-viz-course/index.html",
+      "/online/2025-04-19-python-course/index.html"
+    ]
+  },
+  {
+    "listing": "/bootcamp.html",
+    "items": [
+      "/bootcamp/2026-bootcamp/index.html",
+      "/bootcamp/2025-bootcamp/index.html"
+    ]
+  },
+  {
+    "listing": "/book-club.html",
+    "items": [
+      "/book-club/books-donation/sara_book_donations.html",
+      "/book-club/2026-07-10-ambedkar/index.html",
+      "/book-club/2026-02-03-joe/index.html"
+    ]
+  },
+  {
+    "listing": "/offline.html",
+    "items": [
+      "/offline/computer/index.html",
+      "/offline/english/index.html"
+    ]
+  },
+  {
     "listing": "/people.html",
     "items": [
+      "/profiles/abraham-speaker-24.html",
       "/profiles/anirban-speaker-10.html",
       "/profiles/betsabe-speaker-8.html",
       "/profiles/damni-speaker-2.html",
@@ -19,12 +51,20 @@
       "/profiles/gopinath-speaker-5.html",
       "/profiles/kavitha-speaker-15.html",
       "/profiles/lito-speaker-9.html",
-      "/profiles/nikee-speaker-15.html",
+      "/profiles/nikee-speaker-16.html",
       "/profiles/ozan-speaker-12.html",
       "/profiles/samantha-volunteer-1.html",
+      "/profiles/suman-speaker-19.html",
+      "/profiles/hrithik-speaker-18.html",
+      "/profiles/ihar-speaker-23.html",
+      "/profiles/jason-speaker-22.html",
       "/profiles/jay-speaker-3.html",
+      "/profiles/kenneth-speaker-21.html",
+      "/profiles/natalia-speaker-20.html",
+      "/profiles/neha-speaker-17.html",
       "/profiles/babu-speaker-1.html",
       "/profiles/jessica-speaker-13.html",
+      "/profiles/neeta-speaker-25.html",
       "/profiles/tankiso-speaker-6.html",
       "/profiles/shivani-speaker-11.html",
       "/profiles/wolf-speaker-7.html",
@@ -39,37 +79,6 @@
       "/profiles/06-trustee-krishan.html",
       "/profiles/04-trustee-lalit.html",
       "/profiles/09-trustee-rameshwar.html"
-    ]
-  },
-  {
-    "listing": "/offline.html",
-    "items": [
-      "/offline/computer/index.html",
-      "/offline/english/index.html"
-    ]
-  },
-  {
-    "listing": "/book-club.html",
-    "items": [
-      "/book-club/books-donation/sara_book_donations.html",
-      "/book-club/2026-07-10-ambedkar/index.html",
-      "/book-club/2026-02-03-joe/index.html"
-    ]
-  },
-  {
-    "listing": "/bootcamp.html",
-    "items": [
-      "/bootcamp/2026-bootcamp/index.html",
-      "/bootcamp/2025-bootcamp/index.html"
-    ]
-  },
-  {
-    "listing": "/online.html",
-    "items": [
-      "/online/2026-08-20-sapiens/index.html",
-      "/online/2025-10-24-d3-viz-course/index.html",
-      "/online/2025-06-18-excel-viz-course/index.html",
-      "/online/2025-04-19-python-course/index.html"
     ]
   },
   {

@@ -1,0 +1,17 @@
+---
+title: "Dr. Suman Munday"
+role: "BPSMV, India"
+group: speaker
+year: 2025
+order: 1
+image: images/suman-speaker.jpg
+talk: "Digital Literacy and Women"
+talk-link: "https://youtu.be/3juCmMlDHT8?si=x-YJAATdWnHwoS4e"
+#links:
+  # linkedin: "https://www.linkedin.com/in/nikee-silayach-a13623231/"
+  # x: "https://x.com/"
+  # website: "https://example.org"
+  # email: "name@example.org"
+---
+
+{{< video https://youtu.be/3juCmMlDHT8?si=x-YJAATdWnHwoS4e >}}

@@ -1,0 +1,25 @@
+---
+title: "Natalia Kiseleva"
+role: "Data Art, Russia"
+group: speaker
+year: 2025
+order: 1
+image: images/natalia-speaker.jpg
+talk: "Data Visualization using Excel"
+talk-link: "https://youtu.be/9_U0iGHLRMc?si=Wgs1MiTLAXXqRUfx"
+links:
+   linkedin: "https://www.linkedin.com/in/eolay/"
+  # x: "https://x.com/"
+   website: "https://datavisualizationstudio.com/en"
+  # email: "name@example.org"
+---
+
+Natalia is a data visualisation specialist whose main interest is turning data into clear, engaging visuals. She works on process automation and develops dashboards in Power BI and Tableau. She is also interested in creating data art projects, and she makes educational data comics about data visualisation and analytics.
+
+{{< video https://youtu.be/9_U0iGHLRMc?si=Wgs1MiTLAXXqRUfx >}}
+
+{{< video https://youtu.be/O_XEGemd1rI?si=T49aiTuQA0Tca_rF >}}
+
+{{< video https://youtu.be/SLCROODEXq4?si=twda1t1wV88Z84A2 >}}
+
+{{< video https://youtu.be/lSVBcqgbI0A?si=_IFfpddPSBnbGMN8 >}}
