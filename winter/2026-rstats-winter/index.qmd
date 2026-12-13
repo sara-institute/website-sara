@@ -1,9 +1,10 @@
 ---
 title: "Statistics using R"
 subtitle: "3rd SARA Winter School 2026 | Non-profit Event"
-image: "images/flyer.jpeg"
+image: thumbnail.png
 date: today
 date-format: medium
+file-modified: 
 format:
   html:
     # toc: false
@@ -25,7 +26,7 @@ categories: [R, Data Science, Winter School, Statistics, 3rd, "2026"]
 lightbox: true
 ---
 
-<br>
+![](thumbnail.png)
 
 A five-day, offline, hands-on, in-person course for all learners. No previous coding experience is needed.
 
