@@ -136,11 +136,11 @@ SARA Institute of Data Science, India.
 
 International experts will join online for special talks. Speaker names, affiliations, talk titles and session timings will be announced soon.
 
-- **Dec 25:** *Visualising Spatial Data in R* by Emi Tanaka
-- **Dec 26:** *From Data to Models: Hands-On Machine Learning with R* by Sandra Barragán
-- **Dec 27:** *waiting* by Victoria Muchoki
-- **Dec 28:** *Working with APIs and Web Scraping in R* by Gastón Becerra
-- **Dec 29:** *Using LLMs for Qualitative Coding in R* by Gastón Becerra
+- **Dec 25 (11:30 to 1:00 IST):** *Visualising Spatial Data in R* by Emi Tanaka
+- **Dec 26 (2:30 to 4:00 IST):** *From Data to Models: Hands-On Machine Learning with R* by Sandra Barragán
+- **Dec 27 (4:30 to 6:00 IST):** *Correlation vs. Causation* by Victoria Muchoki
+- **Dec 28 (6:30 to 8:30 IST):** *Working with APIs and Web Scraping in R* by Gastón Becerra
+- **Dec 29 (4:30 to 6:30 IST):** *Using LLMs for Qualitative Coding in R* by Gastón Becerra
 
 ### Ajay Koli, PhD | [{{< fa brands linkedin >}}](https://www.linkedin.com/in/ajay-kumar-koli/)
 
@@ -156,7 +156,7 @@ He will teach all modules across the five days, building concepts progressively 
 |-------|:---:|:---:|---------|
 | ~~Fully free seats~~ | ~~5~~ | ~~₹0~~ | ~~For first-generation learners; apply by **22 November 2026**~~ |
 | ~~Early bird~~ | ~~7~~ | ~~₹3,600~~ | ~~40% discount until **27 November 2026**, or until seats are filled~~ |
-| Regular | 8 | ₹6,000 | Registration closes **18 December 2026** |
+| ~~Regular~~ | ~~8~~ | ~~₹6,000~~ | ~~Registration closes **18 December 2026**~~ |
 | Supporter | — | ₹8,000+ | Optional additional contribution helps support a free seat |
 
 The fee includes **food, accommodation, learning materials and a certificate**. A certificate is provided to participants who attend all five days.
@@ -164,7 +164,7 @@ The fee includes **food, accommodation, learning materials and a certificate**. 
 
 ::: {.callout-important title="Key Dates"}
 
-Free-seat applications close 22 November · free-seat results 25 November · early bird ends 27 November · full-refund deadline 4 December · registration closes 18 December.
+~~Free-seat applications close 22 November · free-seat results 25 November · early bird ends 27 November · full-refund deadline 4 December · registration closes 18 December.~~
 
 :::
 
